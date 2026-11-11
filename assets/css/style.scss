@@ -118,7 +118,7 @@ body {
 
 .hero-main {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 214px;
+  grid-template-columns: minmax(0, 1fr) 188px;
   grid-template-areas:
     "intro photo"
     "pitch photo";
@@ -142,16 +142,17 @@ body {
 .hero-photo {
   grid-area: photo;
   display: block;
-  width: 214px;
+  width: 188px;
   max-width: 100%;
   height: auto;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 4 / 5;
   justify-self: end;
   align-self: center;
-  object-fit: contain;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  box-shadow: 0 3px 12px rgba(24, 33, 47, 0.045);
+  object-fit: cover;
+  object-position: center center;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
 }
 
 .eyebrow {
@@ -410,12 +411,12 @@ body {
 
 @media (max-width: 900px) {
   .hero-main {
-    grid-template-columns: minmax(0, 1fr) 190px;
+    grid-template-columns: minmax(0, 1fr) 164px;
     column-gap: 1.5rem;
   }
 
   .hero-photo {
-    width: 190px;
+    width: 164px;
   }
 
   .research-grid {
@@ -436,7 +437,7 @@ body {
 
 @media (max-width: 720px) {
   .hero-main {
-    grid-template-columns: minmax(0, 1fr) 124px;
+    grid-template-columns: minmax(0, 1fr) 114px;
     grid-template-areas:
       "intro photo"
       "pitch pitch";
@@ -445,7 +446,7 @@ body {
   }
 
   .hero-photo {
-    width: 124px;
+    width: 114px;
   }
 
   body {

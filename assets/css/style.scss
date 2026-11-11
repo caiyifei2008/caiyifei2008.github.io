@@ -116,6 +116,44 @@ body {
   padding: 1.9rem 0 0.7rem;
 }
 
+.hero-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 214px;
+  grid-template-areas:
+    "intro photo"
+    "pitch photo";
+  column-gap: 2.1rem;
+  align-items: center;
+}
+
+.hero-intro {
+  grid-area: intro;
+  align-self: end;
+  min-width: 0;
+}
+
+.hero-main .lead {
+  grid-area: pitch;
+  align-self: start;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.hero-photo {
+  grid-area: photo;
+  display: block;
+  width: 214px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  justify-self: end;
+  align-self: center;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(24, 33, 47, 0.045);
+}
+
 .eyebrow {
   text-transform: uppercase;
   letter-spacing: 0.13em;
@@ -371,6 +409,15 @@ body {
 }
 
 @media (max-width: 900px) {
+  .hero-main {
+    grid-template-columns: minmax(0, 1fr) 190px;
+    column-gap: 1.5rem;
+  }
+
+  .hero-photo {
+    width: 190px;
+  }
+
   .research-grid {
     grid-template-columns: 1fr;
   }
@@ -388,6 +435,19 @@ body {
 }
 
 @media (max-width: 720px) {
+  .hero-main {
+    grid-template-columns: minmax(0, 1fr) 124px;
+    grid-template-areas:
+      "intro photo"
+      "pitch pitch";
+    column-gap: 0.9rem;
+    row-gap: 0.25rem;
+  }
+
+  .hero-photo {
+    width: 124px;
+  }
+
   body {
     background: #ffffff;
   }
@@ -425,5 +485,21 @@ body {
   .publication-entry {
     grid-template-columns: 2.75rem minmax(0, 1fr);
     column-gap: 0.45rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero-main {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "intro"
+      "photo"
+      "pitch";
+    row-gap: 0.65rem;
+  }
+
+  .hero-photo {
+    width: 128px;
+    justify-self: start;
   }
 }

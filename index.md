@@ -5,9 +5,14 @@ title: Yifei Cai
 
 <div class="hero">
   <div class="eyebrow">AI Security & Privacy · Efficient Secure Inference · Privacy-Preserving AI Systems</div>
-  <h1>Yifei Cai</h1>
-  <p class="role">Postdoctoral Research Associate · Iowa State University</p>
-  <p class="lead">I develop practical privacy-preserving AI systems by co-designing machine learning models and secure computation—from HE-aware model optimization to efficient Transformer inference and selective protection for LLMs.</p>
+  <div class="hero-main">
+    <div class="hero-intro">
+      <h1>Yifei Cai</h1>
+      <p class="role">Postdoctoral Research Associate · Iowa State University</p>
+    </div>
+    <p class="lead">I develop practical privacy-preserving AI systems by co-designing machine learning models and secure computation—from HE-aware model optimization to efficient Transformer inference and selective protection for LLMs.</p>
+    <img class="hero-photo" src="/cyf.jpg" alt="Portrait of Yifei Cai" width="1080" height="1080" decoding="async">
+  </div>
 </div>
 
 <div class="home-toolbar">

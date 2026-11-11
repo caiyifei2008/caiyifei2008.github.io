@@ -118,7 +118,7 @@ body {
 
 .hero-main {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 188px;
+  grid-template-columns: minmax(0, 1fr) 212px;
   grid-template-areas:
     "intro photo"
     "pitch photo";
@@ -146,7 +146,7 @@ body {
   max-width: 100%;
   height: auto;
   aspect-ratio: 4 / 5;
-  justify-self: end;
+  justify-self: start;
   align-self: center;
   object-fit: cover;
   object-position: center center;
@@ -411,7 +411,7 @@ body {
 
 @media (max-width: 900px) {
   .hero-main {
-    grid-template-columns: minmax(0, 1fr) 164px;
+    grid-template-columns: minmax(0, 1fr) 182px;
     column-gap: 1.5rem;
   }
 
@@ -437,7 +437,7 @@ body {
 
 @media (max-width: 720px) {
   .hero-main {
-    grid-template-columns: minmax(0, 1fr) 114px;
+    grid-template-columns: minmax(0, 1fr) 126px;
     grid-template-areas:
       "intro photo"
       "pitch pitch";

@@ -41,7 +41,7 @@ title: Yifei Cai
     <h2>Research Roadmap</h2>
     <a class="text-link" href="/research/">Research overview →</a>
   </div>
-  <p class="roadmap-caption">A cohesive, long-term research program in AI security and privacy, advancing from cryptography-aware model optimization to efficient secure inference and practical privacy-preserving AI systems.</p>
+  <p class="roadmap-caption">A focused, cohesive, and long-term research program in AI security and privacy.</p>
   <div class="roadmap-scroll" tabindex="0" role="region" aria-label="Interactive research roadmap; scroll horizontally on smaller screens">
     <svg class="roadmap-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 418" aria-labelledby="roadmap-title roadmap-desc">
       <title id="roadmap-title">Research roadmap</title>

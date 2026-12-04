@@ -113,7 +113,7 @@ body {
 }
 
 .hero {
-  padding: 1.9rem 0 0.7rem;
+  padding: 1.15rem 0 0.3rem;
 }
 
 .hero-main {
@@ -133,7 +133,7 @@ body {
 .hero-photo {
   grid-area: photo;
   display: block;
-  width: 188px;
+  width: 164px;
   max-width: 100%;
   height: auto;
   aspect-ratio: 4 / 5;
@@ -391,6 +391,45 @@ body {
   display: none;
 }
 
+/* On desktop, the portrait shares the top row with the research keywords,
+   rather than starting below them. */
+@media (min-width: 721px) {
+  .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 176px;
+    grid-template-areas:
+      "eyebrow photo"
+      "intro photo";
+    grid-template-rows: auto 1fr;
+    column-gap: 1.8rem;
+    row-gap: 0.35rem;
+    align-items: start;
+  }
+
+  .hero-main {
+    display: contents;
+  }
+
+  .hero > .eyebrow {
+    grid-area: eyebrow;
+  }
+
+  .hero-intro {
+    align-self: center;
+  }
+
+  .hero-photo {
+    align-self: start;
+  }
+}
+
+@media (min-width: 721px) and (max-width: 900px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr) 164px;
+    column-gap: 1.5rem;
+  }
+}
+
 @media (max-width: 900px) {
   .hero-main {
     grid-template-columns: minmax(0, 1fr) 182px;
@@ -451,7 +490,11 @@ body {
   }
 
   .hero {
-    padding: 1.5rem 0 0.75rem;
+    padding: 0.9rem 0 0.35rem;
+  }
+
+  .hero > .eyebrow {
+    margin-bottom: 0.45rem;
   }
 
   .section {

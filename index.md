@@ -43,41 +43,44 @@ title: Yifei Cai
   </div>
   <p class="roadmap-caption">A research program toward secure, private, and efficient AI systems. Select a project to explore its research details.</p>
   <div class="roadmap-scroll" tabindex="0" role="region" aria-label="Interactive research roadmap; scroll horizontally on smaller screens">
-    <svg class="roadmap-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 382" aria-labelledby="roadmap-title roadmap-desc">
+    <svg class="roadmap-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 418" aria-labelledby="roadmap-title roadmap-desc">
       <title id="roadmap-title">Research roadmap</title>
-      <desc id="roadmap-desc">Conceptual connections between first-author research, collaborative projects, and ongoing or future directions. Each project links to the Research page.</desc>
-      <rect class="emerging-outline" x="540" y="274" width="450" height="99" rx="9"/>
+      <desc id="roadmap-desc">Hunter, MOSAIC and StriaNet form the research foundation. StriaNet branches into secure hardware collaborations, secure Transformer inference, and current research. SecDTD branches into DegreeSpar and collaborative AI security and interpretability research. Each node links to the Research page.</desc>
+      <rect class="current-outline" x="535" y="310" width="455" height="103" rx="9"/>
       <g aria-hidden="true">
-        <path class="route-core" d="M142 176 H177 M319 176 C341 176 338 235 363 235 M514 235 C545 235 541 176 570 176 M720 176 H839"/>
-        <path class="route-related" d="M248 144 C248 123 256 119 256 98 M438 203 V98 M438 114 H606 V98 M645 144 C645 112 776 122 809 68 H839"/>
-        <path class="route-future" d="M514 235 C533 235 525 332 540 332"/>
-        <circle class="junction" cx="438" cy="114" r="3.3"/>
-        <text class="group-label" x="185" y="26">Input-side optimization</text>
-        <text class="group-label" x="365" y="26">Secure systems &amp; hardware</text>
-        <text class="group-label" x="839" y="26">AI security</text>
-        <text class="group-label" x="10" y="229">Cryptography-aware model optimization</text>
-        <text class="group-label" x="363" y="286">Secure-native architecture</text>
-        <text class="group-label" x="570" y="132">Transformer research</text>
-        <text class="group-label" x="550" y="291">Emerging directions</text>
+        <path class="route-related" d="M238 150 V94 M490 182 C515 182 503 64 535 64 M679 64 H710 M690 162 C704 162 690 262 710 262 M838 262 H855"/>
+        <path class="route-current" d="M490 182 C520 182 500 371 535 371"/>
+        <path class="route-core" d="M142 182 H172 M304 182 H334 M466 182 H490 C513 182 512 162 535 162 M679 162 H710"/>
+        <circle class="junction" cx="490" cy="182" r="3.5"/>
+        <circle class="junction" cx="690" cy="162" r="3.5"/>
+        <text class="group-label" x="172" y="22">Input-side optimization</text>
+        <text class="group-label" x="535" y="22">Secure systems &amp; hardware</text>
+        <text class="group-label" x="10" y="232">Cryptography-aware model optimization</text>
+        <text class="group-label" x="400" y="232" text-anchor="middle">Secure-native architecture</text>
+        <text class="group-label" x="535" y="118">Secure Transformer inference</text>
+        <text class="group-label" x="710" y="218">AI security</text>
+        <text class="group-label" x="855" y="218">Interpretability</text>
+        <text class="group-label current-label" x="544" y="328">Current research directions</text>
       </g>
-      <a class="node core" href="/research/#hunter" aria-label="Hunter — AsiaCCS 2022" tabindex="0"><title>Hunter — AsiaCCS 2022</title><rect x="10" y="144" width="132" height="64" rx="8"/><text class="node-title" x="76" y="169" text-anchor="middle">Hunter</text><text class="node-meta" x="76" y="196" text-anchor="middle">AsiaCCS 2022</text></a>
-      <a class="node core" href="/research/#mosaic" aria-label="MOSAIC — AsiaCCS 2024" tabindex="0"><title>MOSAIC — AsiaCCS 2024</title><rect x="177" y="144" width="142" height="64" rx="8"/><text class="node-title" x="248" y="169" text-anchor="middle">MOSAIC</text><text class="node-meta" x="248" y="196" text-anchor="middle">AsiaCCS 2024</text></a>
-      <a class="node core" href="/research/#strianet" aria-label="StriaNet — SaTML 2026" tabindex="0"><title>StriaNet — SaTML 2026</title><rect x="363" y="203" width="151" height="64" rx="8"/><text class="node-title" x="438.5" y="228" text-anchor="middle">StriaNet</text><text class="node-meta" x="438.5" y="255" text-anchor="middle">SaTML 2026</text></a>
-      <a class="node core" href="/research/#secdtd" aria-label="SecDTD — EuroS&amp;P 2026" tabindex="0"><title>SecDTD — EuroS&amp;P 2026</title><rect x="570" y="144" width="150" height="64" rx="8"/><text class="node-title" x="645" y="169" text-anchor="middle">SecDTD</text><text class="node-meta" x="645" y="196" text-anchor="middle">EuroS&amp;P 2026</text></a>
-      <a class="node core" href="/research/#degreespar" aria-label="DegreeSpar — Preprint · 2026" tabindex="0"><title>DegreeSpar — Preprint · 2026</title><rect x="839" y="144" width="151" height="64" rx="8"/><text class="node-title" x="914.5" y="169" text-anchor="middle">DegreeSpar</text><text class="node-meta" x="914.5" y="196" text-anchor="middle">Preprint · 2026</text></a>
-      <a class="node related" href="/research/#tile" aria-label="TILE — ACSAC 2024" tabindex="0"><title>TILE — ACSAC 2024</title><rect x="185" y="38" width="143" height="60" rx="8"/><text class="node-title" x="256.5" y="63" text-anchor="middle">TILE</text><text class="node-meta" x="256.5" y="86" text-anchor="middle">ACSAC 2024</text></a>
-      <a class="node related" href="/research/#silentflow" aria-label="Silentflow — ASP-DAC 2026" tabindex="0"><title>Silentflow — ASP-DAC 2026</title><rect x="365" y="38" width="148" height="60" rx="8"/><text class="node-title" x="439" y="63" text-anchor="middle">Silentflow</text><text class="node-meta" x="439" y="86" text-anchor="middle">ASP-DAC 2026</text></a>
-      <a class="node related" href="/research/#tami-mpc" aria-label="TAMI-MPC — DAC 2026" tabindex="0"><title>TAMI-MPC — DAC 2026</title><rect x="532" y="38" width="148" height="60" rx="8"/><text class="node-title" x="606" y="63" text-anchor="middle">TAMI-MPC</text><text class="node-meta" x="606" y="86" text-anchor="middle">DAC 2026</text></a>
-      <a class="node related" href="/research/#df-logit" aria-label="DF-LoGiT — ICML 2026" tabindex="0"><title>DF-LoGiT — ICML 2026</title><rect x="839" y="38" width="151" height="60" rx="8"/><text class="node-title" x="914.5" y="63" text-anchor="middle">DF-LoGiT</text><text class="node-meta" x="914.5" y="86" text-anchor="middle">ICML 2026</text></a>
-      <a class="node future" href="/research/#foundation-models" aria-label="Private Foundation Models — Ongoing research" tabindex="0"><title>Private Foundation Models — Ongoing research</title><rect x="550" y="300" width="138" height="62" rx="8"/><text class="node-title small-title" x="619" y="317" text-anchor="middle">Private Foundation</text><text class="node-title small-title" x="619" y="333" text-anchor="middle">Models</text><text class="node-meta" x="619" y="350" text-anchor="middle">Ongoing research</text></a>
-      <a class="node future" href="/research/#secure-ai-platforms" aria-label="Secure AI Platforms — Future direction" tabindex="0"><title>Secure AI Platforms — Future direction</title><rect x="699" y="300" width="138" height="62" rx="8"/><text class="node-title small-title" x="768" y="317" text-anchor="middle">Secure AI</text><text class="node-title small-title" x="768" y="333" text-anchor="middle">Platforms</text><text class="node-meta" x="768" y="350" text-anchor="middle">Future direction</text></a>
-      <a class="node future" href="/research/#interdisciplinary-ai" aria-label="Interdisciplinary AI Applications — Future direction" tabindex="0"><title>Interdisciplinary AI Applications — Future direction</title><rect x="848" y="300" width="136" height="62" rx="8"/><text class="node-title small-title" x="916" y="317" text-anchor="middle">Interdisciplinary</text><text class="node-title small-title" x="916" y="333" text-anchor="middle">AI Applications</text><text class="node-meta" x="916" y="350" text-anchor="middle">Future direction</text></a>
+      <a class="node core" href="/research/#hunter" aria-label="Hunter — AsiaCCS 2022" tabindex="0"><title>Hunter — AsiaCCS 2022</title><rect x="10" y="150" width="132" height="64" rx="7"/><text class="node-title" x="76" y="175" text-anchor="middle">Hunter</text><text class="node-meta" x="76" y="202" text-anchor="middle">AsiaCCS 2022</text></a>
+      <a class="node core" href="/research/#mosaic" aria-label="MOSAIC — AsiaCCS 2024" tabindex="0"><title>MOSAIC — AsiaCCS 2024</title><rect x="172" y="150" width="132" height="64" rx="7"/><text class="node-title" x="238" y="175" text-anchor="middle">MOSAIC</text><text class="node-meta" x="238" y="202" text-anchor="middle">AsiaCCS 2024</text></a>
+      <a class="node core" href="/research/#strianet" aria-label="StriaNet — SaTML 2026" tabindex="0"><title>StriaNet — SaTML 2026</title><rect x="334" y="150" width="132" height="64" rx="7"/><text class="node-title" x="400" y="175" text-anchor="middle">StriaNet</text><text class="node-meta" x="400" y="202" text-anchor="middle">SaTML 2026</text></a>
+      <a class="node core" href="/research/#secdtd" aria-label="SecDTD — EuroS&amp;P 2026" tabindex="0"><title>SecDTD — EuroS&amp;P 2026</title><rect x="535" y="130" width="144" height="64" rx="7"/><text class="node-title" x="607" y="155" text-anchor="middle">SecDTD</text><text class="node-meta" x="607" y="182" text-anchor="middle">EuroS&amp;P 2026</text></a>
+      <a class="node core" href="/research/#degreespar" aria-label="DegreeSpar — Preprint · 2026" tabindex="0"><title>DegreeSpar — Preprint · 2026</title><rect x="710" y="130" width="128" height="64" rx="7"/><text class="node-title" x="774" y="155" text-anchor="middle">DegreeSpar</text><text class="node-meta" x="774" y="182" text-anchor="middle">Preprint · 2026</text></a>
+      <a class="node related" href="/research/#tile" aria-label="TILE — ACSAC 2024" tabindex="0"><title>TILE — ACSAC 2024</title><rect x="172" y="34" width="132" height="60" rx="7"/><text class="node-title" x="238" y="59" text-anchor="middle">TILE</text><text class="node-meta" x="238" y="82" text-anchor="middle">ACSAC 2024</text></a>
+      <a class="node related" href="/research/#silentflow" aria-label="Silentflow — ASP-DAC 2026" tabindex="0"><title>Silentflow — ASP-DAC 2026</title><rect x="535" y="34" width="144" height="60" rx="7"/><text class="node-title" x="607" y="59" text-anchor="middle">Silentflow</text><text class="node-meta" x="607" y="82" text-anchor="middle">ASP-DAC 2026</text></a>
+      <a class="node related" href="/research/#tami-mpc" aria-label="TAMI-MPC — DAC 2026" tabindex="0"><title>TAMI-MPC — DAC 2026</title><rect x="710" y="34" width="128" height="60" rx="7"/><text class="node-title" x="774" y="59" text-anchor="middle">TAMI-MPC</text><text class="node-meta" x="774" y="82" text-anchor="middle">DAC 2026</text></a>
+      <a class="node related" href="/research/#df-logit" aria-label="DF-LoGiT — ICML 2026" tabindex="0"><title>DF-LoGiT — ICML 2026</title><rect x="710" y="230" width="128" height="64" rx="7"/><text class="node-title" x="774" y="255" text-anchor="middle">DF-LoGiT</text><text class="node-meta" x="774" y="282" text-anchor="middle">ICML 2026</text></a>
+      <a class="node related" href="/research/#mixed-topology-sae" aria-label="When Trees Are Not Enough — Preprint · 2026" tabindex="0"><title>When Trees Are Not Enough — Preprint · 2026</title><rect x="855" y="230" width="135" height="64" rx="7"/><text class="node-title small-title" x="922.5" y="249" text-anchor="middle">When Trees Are</text><text class="node-title small-title" x="922.5" y="265" text-anchor="middle">Not Enough</text><text class="node-meta" x="922.5" y="282" text-anchor="middle">Preprint · 2026</text></a>
+      <a class="node current" href="/research/#foundation-models" aria-label="Privacy-Preserving Foundation Models — Ongoing research" tabindex="0"><title>Privacy-Preserving Foundation Models — Ongoing research</title><rect x="544" y="338" width="142" height="66" rx="7"/><text class="node-title small-title" x="615" y="357" text-anchor="middle">Privacy-Preserving</text><text class="node-title small-title" x="615" y="373" text-anchor="middle">Foundation Models</text><text class="node-meta" x="615" y="392" text-anchor="middle">Ongoing research</text></a>
+      <a class="node current" href="/research/#secure-ai-platforms" aria-label="Secure AI Platforms — Concept design" tabindex="0"><title>Secure AI Platforms — Concept design</title><rect x="695" y="338" width="139" height="66" rx="7"/><text class="node-title small-title" x="764.5" y="357" text-anchor="middle">Secure AI</text><text class="node-title small-title" x="764.5" y="373" text-anchor="middle">Platforms</text><text class="node-meta" x="764.5" y="392" text-anchor="middle">Concept design</text></a>
+      <a class="node current" href="/research/#interdisciplinary-ai" aria-label="Interdisciplinary AI Applications — Exploratory research" tabindex="0"><title>Interdisciplinary AI Applications — Exploratory research</title><rect x="843" y="338" width="138" height="66" rx="7"/><text class="node-title small-title" x="912" y="357" text-anchor="middle">Interdisciplinary</text><text class="node-title small-title" x="912" y="373" text-anchor="middle">AI Applications</text><text class="node-meta" x="912" y="392" text-anchor="middle">Exploratory research</text></a>
     </svg>
   </div>
   <div class="roadmap-legend" aria-label="Roadmap legend">
-    <span><i aria-hidden="true"></i>First-author research</span>
+    <span><i class="legend-core" aria-hidden="true"></i>First-author research</span>
     <span><i class="legend-related" aria-hidden="true"></i>Collaborative research</span>
-    <span><i class="legend-future" aria-hidden="true"></i>Ongoing / future directions</span>
+    <span><i class="legend-current" aria-hidden="true"></i>Current research directions</span>
     <span>Connections indicate research themes, not a strict timeline.</span>
   </div>
 </section>

@@ -60,7 +60,8 @@ Detailed project descriptions will be added as the research overview develops.
   <li id="silentflow"><strong>Silentflow</strong> — ASP-DAC 2026 · <a href="https://doi.org/10.1109/ASP-DAC66049.2026.11420386">Paper</a></li>
   <li id="tami-mpc"><strong>TAMI-MPC</strong> — DAC 2026 · <a href="https://arxiv.org/abs/2603.24861">Paper</a></li>
   <li id="df-logit"><strong>DF-LoGiT</strong> — ICML 2026 · <a href="https://proceedings.mlr.press/v306/shen26a.html">Paper</a></li>
+  <li id="mixed-topology-sae"><strong>When Trees Are Not Enough: Learning Mixed-Topology Feature Graphs with Adaptive Graph Sparse Autoencoders</strong> — 2026 preprint · <a href="https://arxiv.org/abs/2609.36294">Paper</a></li>
   <li id="foundation-models"><strong>Privacy-Preserving Foundation Models</strong> — Ongoing research</li>
-  <li id="secure-ai-platforms"><strong>Secure AI Platforms</strong> — Future direction</li>
-  <li id="interdisciplinary-ai"><strong>Interdisciplinary AI Applications</strong> — Future direction</li>
+  <li id="secure-ai-platforms"><strong>Secure AI Platforms</strong> — Concept design</li>
+  <li id="interdisciplinary-ai"><strong>Interdisciplinary AI Applications</strong> — Exploratory research</li>
 </ul>

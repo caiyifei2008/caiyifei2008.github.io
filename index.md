@@ -78,7 +78,6 @@ title: Yifei Cai
   <div class="roadmap-legend" aria-label="Roadmap legend">
     <span><i class="legend-core" aria-hidden="true"></i>Core Research Program</span>
     <span><i class="legend-related" aria-hidden="true"></i>Collaborative Research</span>
-    <span><i class="legend-current" aria-hidden="true"></i>Ongoing Research Agenda</span>
     <span><span class="legend-mentor" aria-hidden="true">†</span>Co-mentored Student Research</span>
   </div>
 </section>

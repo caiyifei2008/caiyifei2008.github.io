@@ -8,7 +8,7 @@ title: Yifei Cai
   <div class="hero-main">
     <div class="hero-intro">
       <h1>Yifei Cai</h1>
-      <p class="role">Postdoctoral Research Associate<br>Department of Computer Science, Iowa State University</p>
+      <p class="role"><strong>Postdoctoral Research Associate</strong><br>Department of Computer Science, Iowa State University</p>
     </div>
     <img class="hero-photo" src="/cyf.jpg" alt="Portrait of Yifei Cai" width="1080" height="1080" decoding="async">
   </div>
@@ -29,11 +29,11 @@ title: Yifei Cai
   </nav>
 </div>
 
-<section class="section">
+<section class="section about-section">
   <h2>About</h2>
-  <p>I am a Postdoctoral Research Associate in the Department of Computer Science at Iowa State University. I received my Ph.D. in Electrical and Computer Engineering from Old Dominion University in 2025, under the supervision of <a href="https://wu.static.arizona.edu/" target="_blank" rel="noopener">Prof. Hongyi Wu</a> and <a href="https://www.cs.iastate.edu/people/sam-xin" target="_blank" rel="noopener">Prof. Chunsheng Xin</a>.</p>
-  <p>My research focuses on AI security and privacy, privacy-preserving large language models and foundation models, and secure and efficient AI systems. I am particularly interested in developing practical privacy-preserving AI platforms and enabling interdisciplinary AI research in privacy-sensitive domains such as healthcare and agriculture.</p>
-  <p>I also actively co-mentor Ph.D. students on research projects in AI security, privacy, and machine learning.</p>
+  <p>I am a <strong>Postdoctoral Research Associate</strong> in the Department of Computer Science at <strong>Iowa State University</strong>. I received my Ph.D. in Electrical and Computer Engineering from Old Dominion University in 2025, under the supervision of <a href="https://wu.static.arizona.edu/" target="_blank" rel="noopener">Prof. Hongyi Wu</a> and <a href="https://www.cs.iastate.edu/people/sam-xin" target="_blank" rel="noopener">Prof. Chunsheng Xin</a>.</p>
+  <p>My research focuses on <strong>AI security and privacy</strong>, <strong>privacy-preserving large language models and foundation models</strong>, and <strong>secure and efficient AI systems</strong>. I am particularly interested in developing practical privacy-preserving AI platforms and enabling interdisciplinary AI research in privacy-sensitive domains such as healthcare and agriculture.</p>
+  <p>I also actively <strong>co-mentor Ph.D. students</strong> on research projects in AI security, privacy, and machine learning.</p>
 </section>
 
 <section class="section">

@@ -251,6 +251,7 @@ body {
 
 /* Homepage About: consistent, slightly stronger academic prose. */
 .main-content .about-section > p {
+  max-width: 100%;
   font-size: 1.09375rem;
   font-weight: 450;
   line-height: 1.43;

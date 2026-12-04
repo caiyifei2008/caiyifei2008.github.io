@@ -73,6 +73,14 @@ title: Yifei Cai
       <a class="node related mentored" href="/research/#mixed-topology-sae" aria-label="AG-SAE — Preprint · 2026; co-mentored student research" tabindex="0"><title>AG-SAE — Preprint · 2026; co-mentored student research</title><rect x="780" y="230" width="200" height="64" rx="7"/><text class="node-title" x="880" y="255" text-anchor="middle">AG-SAE</text><text class="node-meta" x="880" y="282" text-anchor="middle">Preprint · 2026</text><text class="mentor-marker" x="968" y="246" text-anchor="end" aria-hidden="true">†</text></a>
       <a class="node current" href="/research/#secure-ai-platforms" aria-label="Secure AI Platforms — General-purpose platforms" tabindex="0"><title>Secure AI Platforms — General-purpose platforms</title><rect x="545" y="338" width="190" height="66" rx="7"/><text class="node-title" x="640" y="364" text-anchor="middle">Secure AI Platforms</text><text class="node-meta" x="640" y="392" text-anchor="middle">General-purpose platforms</text></a>
       <a class="node current" href="/research/#interdisciplinary-ai" aria-label="Domain-Specific Secure AI — Healthcare · Agriculture" tabindex="0"><title>Domain-Specific Secure AI — Healthcare · Agriculture</title><rect x="745" y="338" width="240" height="66" rx="7"/><text class="node-title" x="865" y="364" text-anchor="middle">Domain-Specific Secure AI</text><text class="node-meta" x="865" y="392" text-anchor="middle">Healthcare · Agriculture</text></a>
+      <g class="roadmap-inline-legend" role="group" aria-label="Roadmap legend">
+        <path class="route-core" d="M20 326 H49" aria-hidden="true"/>
+        <text class="inline-legend-text" x="61" y="331">Core Research Program</text>
+        <path class="route-related" d="M20 353 H49" aria-hidden="true"/>
+        <text class="inline-legend-text" x="61" y="358">Collaborative Research</text>
+        <text class="inline-legend-marker" x="34.5" y="387" text-anchor="middle" aria-hidden="true">†</text>
+        <text class="inline-legend-text" x="61" y="385">Co-mentored Student Research</text>
+      </g>
     </svg>
   </div>
   <div class="roadmap-legend" aria-label="Roadmap legend">

@@ -610,8 +610,11 @@ body {
 .roadmap-svg .node:hover,
 .roadmap-svg .node:focus { text-decoration: none; }
 
+.roadmap-svg .inline-legend-text { font-size: 14px; font-weight: 450; fill: #526071; }
+.roadmap-svg .inline-legend-marker { fill: #355e87; font-size: 19px; font-weight: 700; }
+
 .roadmap-legend {
-  display: flex;
+  display: none;
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.4rem 1.15rem;
@@ -632,4 +635,6 @@ body {
 @media (max-width: 720px) {
   .roadmap-svg { min-width: 850px; }
   .roadmap-scroll { scrollbar-width: thin; }
+  .roadmap-svg .roadmap-inline-legend { display: none; }
+  .roadmap-legend { display: flex; }
 }

@@ -256,11 +256,11 @@ body {
   font-weight: 450;
   line-height: 1.43;
   color: #18212f;
-  margin: 0.5rem 0;
+  margin: 0;
 }
 
-.main-content .about-section > p:last-child {
-  margin-bottom: 0;
+.main-content .about-section > p:first-of-type {
+  margin-top: 0.5rem;
 }
 
 .main-content .about-section a {

@@ -248,12 +248,12 @@ body {
   line-height: 1.58;
 }
 
-/* Homepage About: readable, compact typography and restrained emphasis. */
+/* Homepage About: consistent, slightly stronger academic prose. */
 .main-content .about-section > p {
-  font-size: 1.0625rem;
-  font-weight: 450;
-  line-height: 1.5;
-  color: var(--ink);
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.55;
+  color: #18212f;
   margin: 0.75rem 0;
 }
 
@@ -262,11 +262,7 @@ body {
 }
 
 .main-content .about-section a {
-  font-weight: 600;
-}
-
-.main-content .about-section strong {
-  font-weight: 650;
+  font-weight: inherit;
 }
 
 .section > h2::after,

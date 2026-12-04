@@ -157,8 +157,14 @@ body {
 .role {
   font-size: 1.16rem;
   font-weight: 450;
-  color: var(--muted);
+  color: #374151;
+  line-height: 1.5;
   margin: 0;
+}
+
+.hero .role strong {
+  color: #26374a;
+  font-weight: 600;
 }
 
 .home-toolbar {
@@ -240,6 +246,27 @@ body {
 .section > p {
   max-width: 960px;
   line-height: 1.58;
+}
+
+/* Homepage About: readable, compact typography and restrained emphasis. */
+.main-content .about-section > p {
+  font-size: 1.0625rem;
+  font-weight: 450;
+  line-height: 1.5;
+  color: var(--ink);
+  margin: 0.75rem 0;
+}
+
+.main-content .about-section > p:last-child {
+  margin-bottom: 0;
+}
+
+.main-content .about-section a {
+  font-weight: 600;
+}
+
+.main-content .about-section strong {
+  font-weight: 650;
 }
 
 .section > h2::after,

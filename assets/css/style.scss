@@ -588,7 +588,7 @@ body {
 .roadmap-svg .route-current { stroke: #8caecb; stroke-width: 3; }
 .roadmap-svg .node rect { fill: #eff5fa; stroke: #355e87; stroke-width: 2.2; }
 .roadmap-svg .node.related rect { fill: #f1f2f3; stroke: #a1a7af; stroke-width: 1.3; }
-.roadmap-svg .node.current rect { fill: #e5eff8; stroke: #afc5d9; stroke-width: 1.2; }
+.roadmap-svg .node.current rect { fill: #edf5fb; stroke: #355e87; stroke-width: 1.7; }
 .roadmap-svg .node text { fill: #18212f; pointer-events: none; }
 .roadmap-svg .node .node-title { font-size: 17px; font-weight: 650; }
 .roadmap-svg .node .node-meta { font-size: 13.5px; font-weight: 450; fill: #496785; }
@@ -596,7 +596,8 @@ body {
 .roadmap-svg .node.current .node-meta { font-size: 12px; }
 .roadmap-svg .node.related .node-meta { fill: #596674; }
 .roadmap-svg .group-label { font-size: 13px; fill: #526b85; font-weight: 600; letter-spacing: 0.02em; }
-.roadmap-svg .current-outline { fill: #f7fafc; stroke: #c8d9e7; stroke-width: 1; }
+.roadmap-svg .current-outline { fill: #f8fbfe; stroke: #355e87; stroke-width: 2; }
+.roadmap-svg .node .mentor-marker { fill: #355e87; font-size: 17px; font-weight: 700; }
 .roadmap-svg .junction { fill: #fff; stroke: #355e87; stroke-width: 1.8; }
 .roadmap-svg .node:hover rect,
 .roadmap-svg .node:focus rect,
@@ -622,7 +623,8 @@ body {
 .roadmap-legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
 .roadmap-legend i { display: inline-block; width: 22px; border-top: 3px solid #355e87; }
 .roadmap-legend .legend-related { border-top: 2px solid #929ba5; }
-.roadmap-legend .legend-current { border-top: 3px solid #8caecb; }
+.roadmap-legend .legend-current { width: 19px; height: 12px; border: 1.5px solid #355e87; background: #edf5fb; border-radius: 2px; }
+.roadmap-legend .legend-mentor { color: #355e87; font-size: 1.05rem; font-weight: 700; line-height: 1; }
 .roadmap-project-index li { scroll-margin-top: 90px; padding: 0.25rem 0; }
 .roadmap-project-index li:target { background: #eaf1f7; outline: 4px solid #eaf1f7; }
 

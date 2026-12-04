@@ -43,14 +43,14 @@ title: Yifei Cai
   </div>
   <p class="roadmap-caption">A research program toward secure, private, and efficient AI systems. Select a project to explore its research details.</p>
   <div class="roadmap-scroll" tabindex="0" role="region" aria-label="Interactive research roadmap; scroll horizontally on smaller screens">
-    <svg class="roadmap-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 418" aria-labelledby="roadmap-title roadmap-desc">
+    <svg class="roadmap-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 418" aria-labelledby="roadmap-title roadmap-desc">
       <title id="roadmap-title">Research roadmap</title>
-      <desc id="roadmap-desc">Hunter, MOSAIC and StriaNet form the research foundation. StriaNet branches into secure hardware collaborations, secure Transformer inference, and current research. Secure Transformer inference and collaborative AI security research branch in parallel; SecDTD leads to DegreeSpar, and DF-LoGiT connects to AG-SAE. Each node links to the Research page.</desc>
-      <rect class="current-outline" x="525" y="310" width="465" height="103" rx="9"/>
+      <desc id="roadmap-desc">Hunter, MOSAIC and StriaNet form the research foundation. StriaNet branches into secure hardware collaborations, secure Transformer inference, and current research. Secure Transformer inference and collaborative AI security research branch in parallel; SecDTD leads to DegreeSpar, and DF-LoGiT connects to AG-SAE. The three research branches continue into an ongoing platform and domain-specific research agenda. A dagger marks co-mentored student research. Each node links to the Research page.</desc>
+      <rect class="current-outline" x="525" y="310" width="490" height="103" rx="9"/>
       <g aria-hidden="true">
-        <path class="route-related" d="M238 150 V94 M490 182 C515 182 503 64 535 64 M735 64 H780 M490 182 C523 182 505 262 535 262 M735 262 H780"/>
-        <path class="route-current" d="M490 182 C491 230 486 371 525 371"/>
-        <path class="route-core" d="M142 182 H172 M304 182 H334 M466 182 H490 C513 182 512 162 535 162 M735 162 H780"/>
+        <path class="route-related" d="M238 150 V94 M490 182 C515 182 503 64 535 64 M735 64 H780 M490 182 C523 182 505 262 535 262 M735 262 H780 M980 64 H1015 M980 262 H1015"/>
+        <path class="route-current" d="M490 182 C491 230 486 371 525 371 M1015 64 V310"/>
+        <path class="route-core" d="M142 182 H172 M304 182 H334 M466 182 H490 C513 182 512 162 535 162 M735 162 H780 M980 162 H1015"/>
         <circle class="junction" cx="490" cy="182" r="3.5"/>
         <text class="group-label" x="172" y="22">Input-side optimization</text>
         <text class="group-label" x="535" y="22">Secure systems &amp; hardware</text>
@@ -59,7 +59,7 @@ title: Yifei Cai
         <text class="group-label" x="535" y="118">Secure Transformer inference</text>
         <text class="group-label" x="535" y="218">AI security</text>
         <text class="group-label" x="780" y="218">LLM interpretability</text>
-        <text class="group-label current-label" x="535" y="328">Platform &amp; Interdisciplinary Initiatives</text>
+        <text class="group-label current-label" x="535" y="328">Ongoing Research Agenda</text>
       </g>
       <a class="node core" href="/research/#hunter" aria-label="Hunter — AsiaCCS 2022" tabindex="0"><title>Hunter — AsiaCCS 2022</title><rect x="10" y="150" width="132" height="64" rx="7"/><text class="node-title" x="76" y="175" text-anchor="middle">Hunter</text><text class="node-meta" x="76" y="202" text-anchor="middle">AsiaCCS 2022</text></a>
       <a class="node core" href="/research/#mosaic" aria-label="MOSAIC — AsiaCCS 2024" tabindex="0"><title>MOSAIC — AsiaCCS 2024</title><rect x="172" y="150" width="132" height="64" rx="7"/><text class="node-title" x="238" y="175" text-anchor="middle">MOSAIC</text><text class="node-meta" x="238" y="202" text-anchor="middle">AsiaCCS 2024</text></a>
@@ -69,16 +69,17 @@ title: Yifei Cai
       <a class="node related" href="/research/#tile" aria-label="TILE — ACSAC 2024" tabindex="0"><title>TILE — ACSAC 2024</title><rect x="172" y="34" width="132" height="60" rx="7"/><text class="node-title" x="238" y="59" text-anchor="middle">TILE</text><text class="node-meta" x="238" y="82" text-anchor="middle">ACSAC 2024</text></a>
       <a class="node related" href="/research/#silentflow" aria-label="Silentflow — ASP-DAC 2026" tabindex="0"><title>Silentflow — ASP-DAC 2026</title><rect x="535" y="34" width="200" height="60" rx="7"/><text class="node-title" x="635" y="59" text-anchor="middle">Silentflow</text><text class="node-meta" x="635" y="82" text-anchor="middle">ASP-DAC 2026</text></a>
       <a class="node related" href="/research/#tami-mpc" aria-label="TAMI-MPC — DAC 2026" tabindex="0"><title>TAMI-MPC — DAC 2026</title><rect x="780" y="34" width="200" height="60" rx="7"/><text class="node-title" x="880" y="59" text-anchor="middle">TAMI-MPC</text><text class="node-meta" x="880" y="82" text-anchor="middle">DAC 2026</text></a>
-      <a class="node related" href="/research/#df-logit" aria-label="DF-LoGiT — ICML 2026" tabindex="0"><title>DF-LoGiT — ICML 2026</title><rect x="535" y="230" width="200" height="64" rx="7"/><text class="node-title" x="635" y="255" text-anchor="middle">DF-LoGiT</text><text class="node-meta" x="635" y="282" text-anchor="middle">ICML 2026</text></a>
-      <a class="node related" href="/research/#mixed-topology-sae" aria-label="AG-SAE — Preprint · 2026" tabindex="0"><title>AG-SAE — Preprint · 2026</title><rect x="780" y="230" width="200" height="64" rx="7"/><text class="node-title" x="880" y="255" text-anchor="middle">AG-SAE</text><text class="node-meta" x="880" y="282" text-anchor="middle">Preprint · 2026</text></a>
-      <a class="node current" href="/research/#secure-ai-platforms" aria-label="Secure AI Platforms — General-purpose platforms" tabindex="0"><title>Secure AI Platforms — General-purpose platforms</title><rect x="535" y="338" width="200" height="66" rx="7"/><text class="node-title small-title" x="635" y="364" text-anchor="middle">Secure AI Platforms</text><text class="node-meta" x="635" y="392" text-anchor="middle">General-purpose platforms</text></a>
-      <a class="node current" href="/research/#interdisciplinary-ai" aria-label="Domain-Specific Secure AI — Healthcare · Agriculture" tabindex="0"><title>Domain-Specific Secure AI — Healthcare · Agriculture</title><rect x="780" y="338" width="200" height="66" rx="7"/><text class="node-title small-title" x="880" y="364" text-anchor="middle">Domain-Specific Secure AI</text><text class="node-meta" x="880" y="392" text-anchor="middle">Healthcare · Agriculture</text></a>
+      <a class="node related mentored" href="/research/#df-logit" aria-label="DF-LoGiT — ICML 2026; co-mentored student research" tabindex="0"><title>DF-LoGiT — ICML 2026; co-mentored student research</title><rect x="535" y="230" width="200" height="64" rx="7"/><text class="node-title" x="635" y="255" text-anchor="middle">DF-LoGiT</text><text class="node-meta" x="635" y="282" text-anchor="middle">ICML 2026</text><text class="mentor-marker" x="723" y="246" text-anchor="end" aria-hidden="true">†</text></a>
+      <a class="node related mentored" href="/research/#mixed-topology-sae" aria-label="AG-SAE — Preprint · 2026; co-mentored student research" tabindex="0"><title>AG-SAE — Preprint · 2026; co-mentored student research</title><rect x="780" y="230" width="200" height="64" rx="7"/><text class="node-title" x="880" y="255" text-anchor="middle">AG-SAE</text><text class="node-meta" x="880" y="282" text-anchor="middle">Preprint · 2026</text><text class="mentor-marker" x="968" y="246" text-anchor="end" aria-hidden="true">†</text></a>
+      <a class="node current" href="/research/#secure-ai-platforms" aria-label="Secure AI Platforms — General-purpose platforms" tabindex="0"><title>Secure AI Platforms — General-purpose platforms</title><rect x="535" y="338" width="225" height="66" rx="7"/><text class="node-title small-title" x="647.5" y="364" text-anchor="middle">Secure AI Platforms</text><text class="node-meta" x="647.5" y="392" text-anchor="middle">General-purpose platforms</text></a>
+      <a class="node current" href="/research/#interdisciplinary-ai" aria-label="Domain-Specific Secure AI — Healthcare · Agriculture" tabindex="0"><title>Domain-Specific Secure AI — Healthcare · Agriculture</title><rect x="775" y="338" width="230" height="66" rx="7"/><text class="node-title small-title" x="890" y="364" text-anchor="middle">Domain-Specific Secure AI</text><text class="node-meta" x="890" y="392" text-anchor="middle">Healthcare · Agriculture</text></a>
     </svg>
   </div>
   <div class="roadmap-legend" aria-label="Roadmap legend">
     <span><i class="legend-core" aria-hidden="true"></i>Core Research Program</span>
     <span><i class="legend-related" aria-hidden="true"></i>Collaborative Research</span>
-    <span><i class="legend-current" aria-hidden="true"></i>Collaborative Initiatives &amp; Proposal Development</span>
+    <span><i class="legend-current" aria-hidden="true"></i>Ongoing Research Agenda</span>
+    <span><span class="legend-mentor" aria-hidden="true">†</span>Co-mentored Student Research</span>
   </div>
 </section>
 

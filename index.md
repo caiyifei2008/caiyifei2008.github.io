@@ -59,7 +59,7 @@ title: Yifei Cai
         <text class="group-label" x="535" y="118">Secure Transformer inference</text>
         <text class="group-label" x="535" y="218">AI security</text>
         <text class="group-label" x="780" y="218">LLM interpretability</text>
-        <text class="group-label current-label" x="535" y="328">Current research directions</text>
+        <text class="group-label current-label" x="535" y="328">Platform &amp; Interdisciplinary Initiatives</text>
       </g>
       <a class="node core" href="/research/#hunter" aria-label="Hunter — AsiaCCS 2022" tabindex="0"><title>Hunter — AsiaCCS 2022</title><rect x="10" y="150" width="132" height="64" rx="7"/><text class="node-title" x="76" y="175" text-anchor="middle">Hunter</text><text class="node-meta" x="76" y="202" text-anchor="middle">AsiaCCS 2022</text></a>
       <a class="node core" href="/research/#mosaic" aria-label="MOSAIC — AsiaCCS 2024" tabindex="0"><title>MOSAIC — AsiaCCS 2024</title><rect x="172" y="150" width="132" height="64" rx="7"/><text class="node-title" x="238" y="175" text-anchor="middle">MOSAIC</text><text class="node-meta" x="238" y="202" text-anchor="middle">AsiaCCS 2024</text></a>
@@ -76,10 +76,9 @@ title: Yifei Cai
     </svg>
   </div>
   <div class="roadmap-legend" aria-label="Roadmap legend">
-    <span><i class="legend-core" aria-hidden="true"></i>First-author research</span>
-    <span><i class="legend-related" aria-hidden="true"></i>Collaborative research</span>
-    <span><i class="legend-current" aria-hidden="true"></i>Current research directions</span>
-    <span>Connections indicate research themes, not a strict timeline.</span>
+    <span><i class="legend-core" aria-hidden="true"></i>Core Research Program</span>
+    <span><i class="legend-related" aria-hidden="true"></i>Collaborative Research</span>
+    <span><i class="legend-current" aria-hidden="true"></i>Collaborative Initiatives &amp; Proposal Development</span>
   </div>
 </section>
 

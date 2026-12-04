@@ -45,3 +45,22 @@ These directions extend my prior work from individual inference optimizations to
 I have contributed technical sections to an **NSF cybersecurity research proposal** on cryptography-aware model compression and efficient private inference. I am also developing concepts for an interdisciplinary privacy-preserving AI research platform combining automated secure-model conversion, selective data protection, and distributed edge–cloud computing.
 
 For a complete publication record and details of my research experience, see [Publications](/publications/) and my [CV (PDF)](/Yifei_Cai_CV.pdf).
+
+## Roadmap Project Index
+
+Detailed project descriptions will be added as the research overview develops.
+
+<ul class="roadmap-project-index">
+  <li id="hunter"><strong>Hunter</strong> — AsiaCCS 2022 · <a href="https://doi.org/10.1145/3488932.3517401">Paper</a></li>
+  <li id="mosaic"><strong>MOSAIC</strong> — AsiaCCS 2024 · <a href="https://doi.org/10.1145/3634737.3637680">Paper</a></li>
+  <li id="strianet"><strong>StriaNet</strong> — SaTML 2026 · <a href="https://doi.org/10.1109/SaTML68715.2026.00056">Paper</a></li>
+  <li id="secdtd"><strong>SecDTD</strong> — EuroS&amp;P 2026 · <a href="https://doi.org/10.1109/EuroSP68448.2026.00050">Paper</a></li>
+  <li id="degreespar"><strong>DegreeSpar</strong> — 2026 preprint · <a href="https://arxiv.org/abs/2609.32204">Paper</a></li>
+  <li id="tile"><strong>TILE</strong> — ACSAC 2024 · <a href="https://doi.org/10.1109/ACSAC63791.2024.00096">Paper</a></li>
+  <li id="silentflow"><strong>Silentflow</strong> — ASP-DAC 2026 · <a href="https://doi.org/10.1109/ASP-DAC66049.2026.11420386">Paper</a></li>
+  <li id="tami-mpc"><strong>TAMI-MPC</strong> — DAC 2026 · <a href="https://arxiv.org/abs/2603.24861">Paper</a></li>
+  <li id="df-logit"><strong>DF-LoGiT</strong> — ICML 2026 · <a href="https://proceedings.mlr.press/v306/shen26a.html">Paper</a></li>
+  <li id="foundation-models"><strong>Privacy-Preserving Foundation Models</strong> — Ongoing research</li>
+  <li id="secure-ai-platforms"><strong>Secure AI Platforms</strong> — Future direction</li>
+  <li id="interdisciplinary-ai"><strong>Interdisciplinary AI Applications</strong> — Future direction</li>
+</ul>

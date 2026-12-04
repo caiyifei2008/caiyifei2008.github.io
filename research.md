@@ -12,7 +12,7 @@ permalink: /research/
   <a href="/Yifei_Cai_CV.pdf" target="_blank" rel="noopener">CV</a>
 </nav>
 
-# Research
+# Research (Under Construction)
 
 My research asks how advanced AI can be both **privacy-preserving and practical**. I work at the intersection of AI security and privacy, machine learning, and secure computation, co-designing model structures, cryptographic operations, and inference systems. My research trajectory connects HE-aware model optimization, efficient secure Transformers, and emerging privacy-preserving LLM systems.
 

@@ -772,4 +772,9 @@ body {
   aspect-ratio: auto;
   align-self: center;
 }
-.selected-publications #selected-degreespar .pub-figure img { width: 100%; height: auto; }
+.selected-publications #selected-degreespar .pub-figure img {
+  width: 100%;
+  height: auto;
+  /* Hide only the outer frame embedded in the original PNG. */
+  clip-path: inset(2.6% 1.05% 1.85% 1.15%);
+}

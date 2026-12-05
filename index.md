@@ -131,9 +131,9 @@ title: Yifei Cai
         <h3>MOSAIC: A Prune-and-Assemble Approach for Efficient Model Pruning in Privacy-Preserving Deep Learning</h3>
         <p class="pub-authors"><strong>Yifei Cai</strong>, Qiao Zhang, Rui Ning, Chunsheng Xin, and Hongyi Wu.</p>
         <div class="pub-kicker"><a class="pub-paper-link" href="https://doi.org/10.1145/3634737.3637680" target="_blank" rel="noopener">DOI</a> · ACM AsiaCCS 2024</div>
-        <p class="pub-description">Develops a flexible prune-and-assemble approach that exploits homomorphic-encryption-friendly computational structures to reduce secure inference costs while preserving predictive accuracy. <a class="pub-details-link" href="/research/#mosaic">Research details →</a></p>
+        <p class="pub-description">MOSAIC decouples fine-grained pruning from HE-friendly structure formation. Through function-preserving input and output channel transformations, it assembles pruned kernels into HE-friendly structures, enabling efficient secure inference while better preserving model accuracy. <a class="pub-details-link" href="/research/#mosaic">Research details →</a></p>
       </div>
-      <div class="pub-figure pub-figure-placeholder" aria-hidden="true"><span>Figure forthcoming</span></div>
+      <div class="pub-figure"><img src="/assets/images/mosaic-prune-assemble.svg" alt="MOSAIC conceptual illustration: fine-grained kernel pruning followed by input and output channel reordering into an HE-friendly diagonal" width="960" height="576" loading="lazy"/></div>
     </article>
 
     <article class="pub-item selected-pub" id="selected-hunter">

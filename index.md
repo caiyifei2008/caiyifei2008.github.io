@@ -32,7 +32,7 @@ title: Yifei Cai
 <section class="section about-section">
   <h2>About</h2>
   <p>I am a Postdoctoral Research Associate in Computer Science at Iowa State University. I received my Ph.D. in Electrical and Computer Engineering from Old Dominion University in 2025, under the supervision of <a href="https://wu.static.arizona.edu/" target="_blank" rel="noopener">Prof. Hongyi Wu</a> and <a href="https://www.cs.iastate.edu/people/sam-xin" target="_blank" rel="noopener">Prof. Chunsheng Xin</a>.</p>
-  <p>My research focuses on AI security and privacy, privacy-preserving large language models, and secure and efficient AI systems. I also co-mentor Ph.D. students on research projects in AI security, privacy, and machine learning.</p>
+  <p>My research focuses on privacy-preserving machine learning, AI security and privacy, and trustworthy AI systems. I also co-mentor Ph.D. students on research projects in AI security, privacy, and machine learning.</p>
 </section>
 
 <section class="section research-roadmap">

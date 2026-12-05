@@ -639,8 +639,15 @@ body {
   .roadmap-legend { display: flex; }
 }
 
-/* Selected first-author research: full-width citation, followed by figure and summary. */
-.selected-publications .selected-pub { padding: 1rem 0; }
+/* Selected first-author research: entire citation and summary on the left, figure on the right. */
+.selected-publications .selected-pub {
+  padding: .85rem 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 28%);
+  gap: 1.05rem;
+  align-items: start;
+}
+.selected-publications .pub-text { min-width: 0; }
 .selected-publications .selected-pub:first-child { padding-top: .5rem; }
 .selected-publications .selected-pub h3 {
   font-size: 1.13rem;
@@ -665,15 +672,6 @@ body {
   font-weight: 650;
   margin: 0 0 .65rem;
 }
-.selected-publications .pub-summary {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 28%);
-  grid-template-areas: "description figure";
-  gap: 1.05rem;
-  align-items: center;
-}
-.selected-publications .pub-description { grid-area: description; }
-.selected-publications .pub-figure { grid-area: figure; }
 .selected-publications .pub-figure {
   width: 100%;
   aspect-ratio: 2 / 1;
@@ -706,10 +704,9 @@ body {
   white-space: nowrap;
 }
 @media (max-width: 600px) {
-  .selected-publications .pub-summary {
-    grid-template-columns: 1fr;
-    grid-template-areas: "description" "figure";
-    gap: .5rem;
+  .selected-publications .selected-pub {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .65rem;
   }
   .selected-publications .pub-figure { max-width: 280px; }
 }

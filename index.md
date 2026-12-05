@@ -121,9 +121,9 @@ title: Yifei Cai
         <h3>SecDTD: Dynamic Token Drop for Secure Transformers Inference</h3>
         <p class="pub-authors"><strong>Yifei Cai</strong>, Zhuoran Li, Yizhou Feng, Qiao Zhang, Hongyi Wu, Danella Zhao, and Chunsheng Xin.</p>
         <div class="pub-kicker"><a class="pub-paper-link" href="https://doi.org/10.1109/EuroSP68448.2026.00050" target="_blank" rel="noopener">DOI</a> · IEEE EuroS&amp;P 2026</div>
-        <p class="pub-description">Introduces dynamic token dropping with oblivious token selection to accelerate secure Transformer inference while protecting selection decisions. Achieves up to 4.47× end-to-end acceleration in the evaluated setting. <a class="pub-details-link" href="/research/#secdtd">Research details →</a></p>
+        <p class="pub-description">SecDTD introduces dynamic token dropping tailored for secure Transformer inference. Its Softmax-independent scoring enables pre-Softmax token dropping, allowing even the expensive Softmax operation itself to benefit from token reduction. SecDTD achieves up to 4.47× end-to-end inference acceleration without accuracy degradation. <a class="pub-details-link" href="/research/#secdtd">Research details →</a></p>
       </div>
-      <div class="pub-figure pub-figure-placeholder" aria-hidden="true"><span>Figure forthcoming</span></div>
+      <div class="pub-figure secdtd-figure"><img src="/assets/images/secdtd-comparison.png" alt="Comparison of conventional post-Softmax token dropping (left) and SecDTD pre-Softmax token dropping (right), showing earlier token reduction and its benefits across more inference operations" width="560" height="366" loading="lazy"/><div class="secdtd-labels"><span>Post-Softmax Drop</span><span>Pre-Softmax Drop</span></div></div>
     </article>
 
     <article class="pub-item selected-pub" id="selected-strianet">

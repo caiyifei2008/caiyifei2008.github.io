@@ -745,3 +745,24 @@ body {
   text-align: center;
   line-height: 1.25;
 }
+
+/* SecDTD: paired comparison, with compact captions aligned to the two panels. */
+.selected-publications #selected-secdtd .pub-figure {
+  aspect-ratio: auto;
+  align-self: center;
+  flex-direction: column;
+  gap: .2rem;
+}
+.selected-publications #selected-secdtd .pub-figure img { width: 100%; height: auto; }
+.selected-publications #selected-secdtd .secdtd-labels {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .3rem;
+  text-align: center;
+  color: #555;
+  font-size: .69rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.selected-publications #selected-secdtd .secdtd-labels span:last-child { color: #355e87; }

@@ -121,9 +121,9 @@ title: Yifei Cai
         <h3>Towards Zero Rotation and Beyond: Architecting Neural Networks for Fast Secure Inference with Homomorphic Encryption</h3>
         <p class="pub-authors"><strong>Yifei Cai</strong>, Yizhou Feng, Qiao Zhang, Chunsheng Xin, and Hongyi Wu.</p>
         <div class="pub-kicker"><a class="pub-paper-link" href="https://doi.org/10.1109/SaTML68715.2026.00056" target="_blank" rel="noopener">DOI</a> · IEEE SaTML 2026</div>
-        <p class="pub-description">Designs HE-efficient neural network architectures from the outset, reducing expensive ciphertext rotations rather than adapting conventional architectures after training. <a class="pub-details-link" href="/research/#strianet">Research details →</a></p>
+        <p class="pub-description">StriaNet goes beyond the inherent limitations of HE-aware pruning by designing neural networks from scratch with inherently HE-friendly structures. Its novel exRot-free diagonal pattern eliminates external ciphertext rotations in core convolutional blocks, substantially reducing secure inference costs. <a class="pub-details-link" href="/research/#strianet">Research details →</a></p>
       </div>
-      <div class="pub-figure pub-figure-placeholder" aria-hidden="true"><span>Figure forthcoming</span></div>
+      <div class="pub-figure striablock-figure"><div class="striablock-label">StriaBlock · exRot-free pattern</div><img src="/assets/images/striablock-exrot-free.webp" alt="Original StriaBlock schematic showing equivalent inference and training forms, with an exRot-free diagonal convolution pattern" width="240" height="256" loading="lazy"/></div>
     </article>
 
     <article class="pub-item selected-pub" id="selected-mosaic">

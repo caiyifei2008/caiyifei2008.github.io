@@ -710,3 +710,13 @@ body {
   }
   .selected-publications .pub-figure { max-width: 280px; }
 }
+
+/* Hunter: square weight cells, with the figure filling the full right column. */
+.selected-publications #selected-hunter .pub-figure {
+  aspect-ratio: auto;
+  align-self: center;
+}
+.selected-publications #selected-hunter .pub-figure img {
+  width: 100%;
+  height: auto;
+}

@@ -111,9 +111,9 @@ title: Yifei Cai
         <h3>DegreeSpar: Structured Degree Sparsity for Efficient Secure Transformer Inference</h3>
         <p class="pub-authors"><strong>Yifei Cai</strong>, Zhuoran Li, Xiaozuo Shen, Hongyi Wu, and Chunsheng Xin.</p>
         <div class="pub-kicker"><a class="pub-paper-link" href="https://arxiv.org/abs/2609.32204" target="_blank" rel="noopener">arXiv</a> · Under review · 2026</div>
-        <p class="pub-description">Coordinates polynomial-degree, token, and model-dimension compression through structured degree sparsity, reducing secure Transformer inference costs while preserving model accuracy. <a class="pub-details-link" href="/research/#degreespar">Research details →</a></p>
+        <p class="pub-description">DegreeSpar introduces polynomial degree as a unified optimization space for secure Transformer compression, jointly optimizing nonlinear approximation, token pruning, and model pruning through structured degree sparsity. This unified approach achieves a superior accuracy–latency trade-off, delivering 2.29×–6.63× speedups across vision and language Transformers. <a class="pub-details-link" href="/research/#degreespar">Research details →</a></p>
       </div>
-      <div class="pub-figure pub-figure-placeholder" aria-hidden="true"><span>Figure forthcoming</span></div>
+      <div class="pub-figure"><img src="/assets/images/degreespar-original.png" alt="DegreeSpar overview: entry-wise, token-aligned, and dimension-aligned sparsity in a shared polynomial degree optimization space" width="870" height="549" loading="lazy"/></div>
     </article>
 
     <article class="pub-item selected-pub" id="selected-secdtd">

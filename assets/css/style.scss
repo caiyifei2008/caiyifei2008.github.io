@@ -766,3 +766,10 @@ body {
   line-height: 1.2;
 }
 .selected-publications #selected-secdtd .secdtd-labels span:last-child { color: #355e87; }
+
+/* DegreeSpar: retain the original figure proportions. */
+.selected-publications #selected-degreespar .pub-figure {
+  aspect-ratio: auto;
+  align-self: center;
+}
+.selected-publications #selected-degreespar .pub-figure img { width: 100%; height: auto; }

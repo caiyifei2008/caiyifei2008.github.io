@@ -143,7 +143,7 @@ title: Yifei Cai
         <div class="pub-kicker"><a class="pub-paper-link" href="https://doi.org/10.1145/3488932.3517401" target="_blank" rel="noopener">DOI</a> · ACM AsiaCCS 2022</div>
         <p class="pub-description">The first framework to define three HE-friendly structures for model pruning, bridging the mismatch between conventional model compression and encrypted computation. Hunter pioneered HE-aware pruning for efficient secure inference. <a class="pub-details-link" href="/research/#hunter">Research details →</a></p>
       </div>
-      <div class="pub-figure"><img src="/assets/images/hunter-pruning.svg" alt="Conceptual comparison of HE-friendly diagonal pruning, individual weight pruning, and conventional structured pruning" width="960" height="660" loading="lazy"/></div>
+      <div class="pub-figure"><img src="/assets/images/hunter-pruning.svg?v=2" alt="Conceptual comparison of HE-friendly diagonal pruning, unstructured pruning, and conventional structured pruning" width="960" height="660" loading="lazy"/></div>
     </article>
   </div>
 </section>

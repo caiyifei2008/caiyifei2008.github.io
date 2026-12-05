@@ -42,9 +42,10 @@ title: Yifei Cai
   </div>
   <p class="roadmap-caption">A focused, cohesive, and long-term research program in AI security and privacy.</p>
   <div class="roadmap-scroll" tabindex="0" role="region" aria-label="Interactive research roadmap; scroll horizontally on smaller screens">
-    <svg class="roadmap-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 418" aria-labelledby="roadmap-title roadmap-desc">
+    <svg class="roadmap-svg" xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 1062 447" aria-labelledby="roadmap-title roadmap-desc">
       <title id="roadmap-title">Research roadmap</title>
       <desc id="roadmap-desc">Hunter, MOSAIC and StriaNet form the research foundation. StriaNet branches into secure hardware collaborations, secure Transformer inference, and current research. Secure Transformer inference and collaborative AI security research branch in parallel; SecDTD leads to DegreeSpar, and DF-LoGiT connects to AG-SAE. The three upper research branches have independent continuation lines. The ongoing platform and domain-specific research agenda is a separate branch aligned with the upper research rows. A dagger marks co-mentored student research. Each node links to the Research page.</desc>
+      <rect class="roadmap-frame" x="-10" y="-10" width="1058" height="443" rx="7" fill="none" stroke="#dce3eb" stroke-width="1" aria-hidden="true"/>
       <path class="current-outline" d="M1015 310 H544 Q535 310 535 319 V404 Q535 413 544 413 H1015"/>
       <g aria-hidden="true">
         <path class="route-related" d="M205 150 C205 118 217 92 245 92 M490 182 C515 182 503 64 535 64 M735 64 H780 M490 182 C523 182 505 262 535 262 M735 262 H780 M980 64 H1015 M980 262 H1015"/>
@@ -123,7 +124,7 @@ title: Yifei Cai
         <div class="pub-kicker"><a class="pub-paper-link" href="https://doi.org/10.1109/SaTML68715.2026.00056" target="_blank" rel="noopener">DOI</a> · IEEE SaTML 2026</div>
         <p class="pub-description">StriaNet goes beyond the inherent limitations of HE-aware pruning by designing neural networks from scratch with inherently HE-friendly structures. Its novel exRot-free diagonal pattern eliminates external ciphertext rotations in core convolutional blocks, substantially reducing secure inference costs. <a class="pub-details-link" href="/research/#strianet">Research details →</a></p>
       </div>
-      <div class="pub-figure striablock-figure"><div class="striablock-label">StriaBlock · exRot-free pattern</div><img src="/assets/images/striablock-exrot-free.webp" alt="Original StriaBlock schematic showing equivalent inference and training forms, with an exRot-free diagonal convolution pattern" width="240" height="256" loading="lazy"/></div>
+      <div class="pub-figure striablock-figure"><img src="/assets/images/striablock-compact.png" alt="Original StriaBlock schematic showing equivalent inference and training forms, with an exRot-free diagonal convolution pattern" width="311" height="287" loading="lazy"/><div class="striablock-label">StriaBlock · exRot-free pattern</div></div>
     </article>
 
     <article class="pub-item selected-pub" id="selected-mosaic">

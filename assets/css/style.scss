@@ -727,8 +727,10 @@ body {
 .selected-publications #selected-strianet .pub-figure {
   aspect-ratio: auto;
   align-self: center;
+  justify-self: center;
+  max-width: 195px;
   flex-direction: column;
-  gap: .25rem;
+  gap: .2rem;
 }
 .selected-publications #selected-strianet .pub-figure img {
   width: 100%;

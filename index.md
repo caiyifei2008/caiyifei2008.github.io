@@ -143,7 +143,7 @@ title: Yifei Cai
         <div class="pub-kicker"><a class="pub-paper-link" href="https://doi.org/10.1145/3634737.3637680" target="_blank" rel="noopener">DOI</a> · ACM AsiaCCS 2024</div>
         <p class="pub-description">MOSAIC decouples fine-grained pruning from HE-friendly structure formation. Through function-preserving input and output channel transformations, it assembles pruned kernels into HE-friendly structures, enabling efficient secure inference while better preserving model accuracy. <a class="pub-details-link" href="/research/#mosaic">Research details →</a></p>
       </div>
-      <div class="pub-figure"><img src="/assets/images/mosaic-prune-assemble.svg" alt="MOSAIC conceptual illustration: fine-grained kernel pruning followed by input and output channel reordering into an HE-friendly diagonal" width="960" height="576" loading="lazy"/></div>
+      <div class="pub-figure"><img src="/assets/images/mosaic-prune-assemble.svg?v=2" alt="MOSAIC conceptual illustration: fine-grained kernel pruning followed by input and output channel reordering into an HE-friendly diagonal" width="960" height="576" loading="lazy"/></div>
     </article>
 
     <article class="pub-item selected-pub" id="selected-hunter">
@@ -153,7 +153,7 @@ title: Yifei Cai
         <div class="pub-kicker"><a class="pub-paper-link" href="https://doi.org/10.1145/3488932.3517401" target="_blank" rel="noopener">DOI</a> · ACM AsiaCCS 2022</div>
         <p class="pub-description">The first framework to define three HE-friendly structures for model pruning, bridging the mismatch between conventional model compression and encrypted computation. Hunter pioneered HE-aware pruning for efficient secure inference. <a class="pub-details-link" href="/research/#hunter">Research details →</a></p>
       </div>
-      <div class="pub-figure"><img src="/assets/images/hunter-pruning.svg?v=2" alt="Conceptual comparison of HE-friendly diagonal pruning, unstructured pruning, and conventional structured pruning" width="960" height="660" loading="lazy"/></div>
+      <div class="pub-figure"><img src="/assets/images/hunter-pruning.svg?v=3" alt="Conceptual comparison of HE-friendly diagonal pruning, unstructured pruning, and conventional structured pruning" width="960" height="660" loading="lazy"/></div>
     </article>
   </div>
 </section>

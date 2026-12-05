@@ -90,46 +90,61 @@ title: Yifei Cai
   </div>
 </section>
 
-<section class="section">
+<section class="section selected-publications">
   <div class="section-heading">
     <h2>Selected Publications</h2>
     <a class="text-link" href="/publications/">All publications →</a>
   </div>
 
   <div class="pub-list">
-    <article class="pub-item">
+    <article class="pub-item selected-pub" id="selected-degreespar">
+      <h3>DegreeSpar: Structured Degree Sparsity for Efficient Secure Transformer Inference <a class="pub-paper-link" href="https://arxiv.org/abs/2609.32204" target="_blank" rel="noopener">[arXiv]</a></h3>
+      <p class="pub-authors"><strong>Yifei Cai</strong>, Zhuoran Li, Xiaozuo Shen, Hongyi Wu, and Chunsheng Xin.</p>
+      <div class="pub-kicker">arXiv preprint · Under review · 2026</div>
+      <div class="pub-summary">
+        <div class="pub-figure pub-figure-placeholder" aria-hidden="true"><span>Figure forthcoming</span></div>
+        <p class="pub-description">Coordinates polynomial-degree, token, and model-dimension compression through structured degree sparsity, reducing secure Transformer inference costs while preserving model accuracy. <a class="pub-details-link" href="/research/#degreespar">Research details →</a></p>
+      </div>
+    </article>
+
+    <article class="pub-item selected-pub" id="selected-secdtd">
+      <h3>SecDTD: Dynamic Token Drop for Secure Transformers Inference <a class="pub-paper-link" href="https://doi.org/10.1109/EuroSP68448.2026.00050" target="_blank" rel="noopener">[DOI]</a></h3>
+      <p class="pub-authors"><strong>Yifei Cai</strong>, Zhuoran Li, Yizhou Feng, Qiao Zhang, Hongyi Wu, Danella Zhao, and Chunsheng Xin.</p>
       <div class="pub-kicker">IEEE EuroS&amp;P 2026</div>
-      <h3>SecDTD: Dynamic Token Drop for Secure Transformers Inference</h3>
-      <p><strong>Yifei Cai</strong>, Zhuoran Li, Yizhou Feng, Qiao Zhang, Hongyi Wu, Danella Zhao, and Chunsheng Xin.</p>
-      <p><a href="https://doi.org/10.1109/EuroSP68448.2026.00050" target="_blank" rel="noopener">DOI</a></p>
+      <div class="pub-summary">
+        <div class="pub-figure pub-figure-placeholder" aria-hidden="true"><span>Figure forthcoming</span></div>
+        <p class="pub-description">Introduces dynamic token dropping with oblivious token selection to accelerate secure Transformer inference while protecting selection decisions. Achieves up to 4.47× end-to-end acceleration in the evaluated setting. <a class="pub-details-link" href="/research/#secdtd">Research details →</a></p>
+      </div>
     </article>
 
-    <article class="pub-item">
+    <article class="pub-item selected-pub" id="selected-strianet">
+      <h3>Towards Zero Rotation and Beyond: Architecting Neural Networks for Fast Secure Inference with Homomorphic Encryption <a class="pub-paper-link" href="https://doi.org/10.1109/SaTML68715.2026.00056" target="_blank" rel="noopener">[DOI]</a></h3>
+      <p class="pub-authors"><strong>Yifei Cai</strong>, Yizhou Feng, Qiao Zhang, Chunsheng Xin, and Hongyi Wu.</p>
       <div class="pub-kicker">IEEE SaTML 2026</div>
-      <h3>Towards Zero Rotation and Beyond: Architecting Neural Networks for Fast Secure Inference with Homomorphic Encryption</h3>
-      <p><strong>Yifei Cai</strong>, Yizhou Feng, Qiao Zhang, Chunsheng Xin, and Hongyi Wu.</p>
-      <p><a href="https://doi.org/10.1109/SaTML68715.2026.00056" target="_blank" rel="noopener">DOI</a></p>
+      <div class="pub-summary">
+        <div class="pub-figure pub-figure-placeholder" aria-hidden="true"><span>Figure forthcoming</span></div>
+        <p class="pub-description">Designs HE-efficient neural network architectures from the outset, reducing expensive ciphertext rotations rather than adapting conventional architectures after training. <a class="pub-details-link" href="/research/#strianet">Research details →</a></p>
+      </div>
     </article>
 
-    <article class="pub-item">
-      <div class="pub-kicker">ICML 2026</div>
-      <h3>DF-LoGiT: Data-Free Logic-Gated Backdoor Attacks in Vision Transformers</h3>
-      <p>Xiaozuo Shen, <strong>Yifei Cai</strong>, Rui Ning, Chunsheng Xin, and Hongyi Wu.</p>
-      <p><a href="https://proceedings.mlr.press/v306/shen26a.html" target="_blank" rel="noopener">Paper</a></p>
-    </article>
-
-    <article class="pub-item">
+    <article class="pub-item selected-pub" id="selected-mosaic">
+      <h3>MOSAIC: A Prune-and-Assemble Approach for Efficient Model Pruning in Privacy-Preserving Deep Learning <a class="pub-paper-link" href="https://doi.org/10.1145/3634737.3637680" target="_blank" rel="noopener">[DOI]</a></h3>
+      <p class="pub-authors"><strong>Yifei Cai</strong>, Qiao Zhang, Rui Ning, Chunsheng Xin, and Hongyi Wu.</p>
       <div class="pub-kicker">ACM AsiaCCS 2024</div>
-      <h3>MOSAIC: A Prune-and-Assemble Approach for Efficient Model Pruning in Privacy-Preserving Deep Learning</h3>
-      <p><strong>Yifei Cai</strong>, Qiao Zhang, Rui Ning, Chunsheng Xin, and Hongyi Wu.</p>
-      <p><a href="https://doi.org/10.1145/3634737.3637680" target="_blank" rel="noopener">DOI</a></p>
+      <div class="pub-summary">
+        <div class="pub-figure pub-figure-placeholder" aria-hidden="true"><span>Figure forthcoming</span></div>
+        <p class="pub-description">Develops a flexible prune-and-assemble approach that exploits homomorphic-encryption-friendly computational structures to reduce secure inference costs while preserving predictive accuracy. <a class="pub-details-link" href="/research/#mosaic">Research details →</a></p>
+      </div>
     </article>
 
-    <article class="pub-item">
+    <article class="pub-item selected-pub" id="selected-hunter">
+      <h3>Hunter: HE-Friendly Structured Pruning for Efficient Privacy-Preserving Deep Learning <a class="pub-paper-link" href="https://doi.org/10.1145/3488932.3517401" target="_blank" rel="noopener">[DOI]</a></h3>
+      <p class="pub-authors"><strong>Yifei Cai</strong>, Qiao Zhang, Rui Ning, Chunsheng Xin, and Hongyi Wu.</p>
       <div class="pub-kicker">ACM AsiaCCS 2022</div>
-      <h3>Hunter: HE-Friendly Structured Pruning for Efficient Privacy-Preserving Deep Learning</h3>
-      <p><strong>Yifei Cai</strong>, Qiao Zhang, Rui Ning, Chunsheng Xin, and Hongyi Wu.</p>
-      <p><a href="https://doi.org/10.1145/3488932.3517401" target="_blank" rel="noopener">DOI</a></p>
+      <div class="pub-summary">
+        <div class="pub-figure pub-figure-placeholder" aria-hidden="true"><span>Figure forthcoming</span></div>
+        <p class="pub-description">Introduces HE-friendly structured pruning to remove costly encrypted computational structures, addressing the mismatch between conventional model sparsity and secure inference efficiency. <a class="pub-details-link" href="/research/#hunter">Research details →</a></p>
+      </div>
     </article>
   </div>
 </section>

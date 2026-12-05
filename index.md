@@ -46,6 +46,12 @@ title: Yifei Cai
       <title id="roadmap-title">Research roadmap</title>
       <desc id="roadmap-desc">Hunter, MOSAIC and StriaNet form the research foundation. StriaNet branches into secure hardware collaborations, secure Transformer inference, and current research. Secure Transformer inference and collaborative AI security research branch in parallel; SecDTD leads to DegreeSpar, and DF-LoGiT connects to AG-SAE. The three upper research branches have independent continuation lines. The ongoing platform and domain-specific research agenda is a separate branch aligned with the upper research rows; three dots at its open right edge indicate further research directions. A dagger marks co-mentored student research. Each node links to the Research page.</desc>
       <rect class="roadmap-frame" x="0" y="-1" width="1030" height="420" rx="5" fill="none" stroke="#dce3eb" stroke-width="1" aria-hidden="true"/>
+      <g class="roadmap-click-hint" aria-hidden="true">
+        <g transform="translate(13 10) scale(.78)" fill="none" stroke="#496785" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m9 9 5 12 1.8-5.2L21 14 9 9Z M8 2v4 M2 8h4 M3.5 3.5 6 6 M12 3l-1 3 M3 12l3-1"/>
+        </g>
+        <text x="37" y="23" font-size="14" font-weight="450" fill="#496785">Click any project to explore its research details.</text>
+      </g>
       <path class="current-outline" d="M1015 310 H544 Q535 310 535 319 V404 Q535 413 544 413 H1015"/>
       <g aria-hidden="true">
         <path class="route-related" d="M205 150 C205 118 217 92 245 92 M490 182 C515 182 503 64 535 64 M735 64 H780 M490 182 C523 182 505 262 535 262 M735 262 H780 M980 64 H1015 M980 262 H1015"/>

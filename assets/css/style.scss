@@ -606,6 +606,8 @@ body {
   stroke: #244e77;
   stroke-width: 2;
 }
+.roadmap-svg a.node,
+.roadmap-svg a.node rect { cursor: pointer; }
 .roadmap-svg .node:focus-visible { outline: none; }
 .roadmap-svg .node:hover,
 .roadmap-svg .node:focus { text-decoration: none; }

@@ -142,9 +142,9 @@ title: Yifei Cai
         <h3>Hunter: HE-Friendly Structured Pruning for Efficient Privacy-Preserving Deep Learning</h3>
         <p class="pub-authors"><strong>Yifei Cai</strong>, Qiao Zhang, Rui Ning, Chunsheng Xin, and Hongyi Wu.</p>
         <div class="pub-kicker"><a class="pub-paper-link" href="https://doi.org/10.1145/3488932.3517401" target="_blank" rel="noopener">DOI</a> · ACM AsiaCCS 2022</div>
-        <p class="pub-description">Introduces HE-friendly structured pruning to remove costly encrypted computational structures, addressing the mismatch between conventional model sparsity and secure inference efficiency. <a class="pub-details-link" href="/research/#hunter">Research details →</a></p>
+        <p class="pub-description">The first framework to define three HE-friendly structures for model pruning, bridging the mismatch between conventional model compression and encrypted computation. Hunter pioneered HE-aware pruning for efficient secure inference. <a class="pub-details-link" href="/research/#hunter">Research details →</a></p>
       </div>
-      <div class="pub-figure pub-figure-placeholder" aria-hidden="true"><span>Figure forthcoming</span></div>
+      <div class="pub-figure"><img src="/assets/images/hunter-pruning.webp" alt="Conceptual comparison of HE-friendly diagonal pruning, individual weight pruning, and conventional structured pruning" width="500" height="250" loading="lazy"/></div>
     </article>
   </div>
 </section>

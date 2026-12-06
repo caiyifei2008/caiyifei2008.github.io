@@ -54,10 +54,10 @@ title: Yifei Cai
       </g>
       <path class="current-outline" d="M1015 310 H544 Q535 310 535 319 V404 Q535 413 544 413 H1015"/>
       <g aria-hidden="true">
-        <path class="route-related" d="M205 150 C205 118 217 92 245 92 M490 182 C515 182 503 64 535 64 M735 64 H780 M490 182 C523 182 505 262 535 262 M735 262 H780 M980 64 H1015 M980 262 H1015"/>
-        <path class="route-current" d="M490 182 C491 230 486 371 535 371"/>
-        <path class="route-core" d="M142 182 H172 M304 182 H334 M466 182 H490 C513 182 512 162 535 162 M735 162 H780 M980 162 H1015"/>
-        <circle class="junction" cx="490" cy="182" r="3.5"/>
+        <path class="route-related" d="M205 150 C205 118 217 92 245 92 M480 182 C495 160 511 64 535 64 M735 64 H780 M480 182 C495 197 511 262 535 262 M735 262 H780 M980 64 H1015 M980 262 H1015"/>
+        <path class="route-current" d="M480 182 C495 218 511 371 535 371"/>
+        <path class="route-core" d="M142 182 H172 M304 182 H334 M466 182 H480 C495 178 511 162 535 162 M735 162 H780 M980 162 H1015"/>
+        <circle class="junction" cx="480" cy="182" r="3.5"/>
         <text class="group-label" x="245" y="50">Input-side optimization</text>
         <text class="group-label" x="535" y="22">Secure systems &amp; hardware</text>
         <text class="group-label" x="10" y="232">Cryptography-aware model optimization</text>

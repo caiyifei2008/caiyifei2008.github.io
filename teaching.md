@@ -53,5 +53,3 @@ I see effective mentoring as a progression toward research independence. Student
 ## Professional Service
 
 **Journal manuscript reviewing (2023–present).** I have reviewed manuscripts for *IEEE Transactions on Computers*, *IEEE Transactions on Cloud Computing*, *IEEE Transactions on Services Computing*, and *IEEE Transactions on Mobile Computing*.
-
-Additional details of my academic experience are available in my [CV (PDF)](/Yifei_Cai_CV.pdf).

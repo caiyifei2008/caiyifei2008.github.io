@@ -17,16 +17,6 @@ permalink: /research/
   <p class="research-subtitle">Secure, Private, and Efficient AI Systems</p>
   <p class="research-lead">My research advances <strong>trustworthy AI from model design to secure computing infrastructure</strong>, with a core focus on making privacy-preserving AI practical. I approach security not simply as an additional constraint on conventional AI, but as a design principle that changes how models, protocols, and systems should be optimized together.</p>
 
-  <nav class="research-route-nav" aria-label="Explore the research program">
-    <div class="research-index-heading"><strong>From research foundations to future directions</strong><a href="/#research-roadmap">Interactive roadmap →</a></div>
-    <div class="research-route-links">
-      <a href="#core-research">Research foundations</a>
-      <a href="#collaborative-research">Complementary branches</a>
-      <a href="#selective-privacy">Current research</a>
-      <a href="#future-agenda">Independent agenda</a>
-    </div>
-  </nav>
-
   <section class="section research-section" id="core-research">
     <h2>Research Foundations</h2>
     <p>My core first-author research began with a mismatch between machine learning optimization and cryptographic computation. It has evolved from adapting existing networks to designing secure-native architectures, and from static model compression to adaptive and jointly optimized Transformer computation. From MOSAIC through DegreeSpar, I originated the core research questions and led technical design, implementation, and evaluation.</p>

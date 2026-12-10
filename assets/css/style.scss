@@ -827,6 +827,10 @@ body {
   padding: .55rem 0 .2rem;
 }
 .main-content:has(.hero) .hero h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.035em;
   margin: .15rem 0 .4rem;
 }
 .main-content:has(.hero) .home-toolbar {

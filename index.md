@@ -32,15 +32,15 @@ title: Yifei Cai
 <section class="section about-section">
   <h2>About</h2>
   <p>I am a Postdoctoral Research Associate in Computer Science at Iowa State University. I received my Ph.D. in Electrical and Computer Engineering from Old Dominion University in 2025, under the supervision of <a href="https://wu.static.arizona.edu/" target="_blank" rel="noopener">Prof. Hongyi Wu</a> and <a href="https://www.cs.iastate.edu/people/sam-xin" target="_blank" rel="noopener">Prof. Chunsheng Xin</a>.</p>
-  <p>My research focuses on privacy-preserving machine learning, AI security and privacy, and trustworthy AI systems. I also co-mentor Ph.D. students on research projects in AI security, large language model interpretability, and natural language processing.</p>
+  <p>My research advances trustworthy AI from model design to secure computing infrastructure, with a core focus on making privacy-preserving AI practical. I co-design machine learning models, cryptographic mechanisms, and computing systems, and collaborate on AI security, LLM interpretability, and secure hardware. I also co-mentor Ph.D. students in AI security and interpretability.</p>
 </section>
 
-<section class="section research-roadmap">
+<section class="section research-roadmap" id="research-roadmap">
   <div class="section-heading">
     <h2>Research Roadmap</h2>
     <a class="text-link" href="/research/">Research overview →</a>
   </div>
-  <p class="roadmap-caption">A focused, cohesive, and long-term research program in AI security and privacy.</p>
+  <p class="roadmap-caption">A cohesive research program connecting secure AI methods, complementary research, and ongoing platform and application research.</p>
   <div class="roadmap-scroll" tabindex="0" role="region" aria-label="Interactive research roadmap; scroll horizontally on smaller screens">
     <svg class="roadmap-svg" xmlns="http://www.w3.org/2000/svg" viewBox="-2 -3 1034 424" aria-labelledby="roadmap-title roadmap-desc">
       <title id="roadmap-title">Research roadmap</title>
@@ -65,7 +65,7 @@ title: Yifei Cai
         <text class="group-label" x="535" y="118">Secure Transformer inference</text>
         <text class="group-label" x="535" y="218">AI security</text>
         <text class="group-label" x="780" y="218">LLM interpretability</text>
-        <text class="group-label current-label" x="545" y="328">Ongoing Research Agenda</text>
+        <text class="group-label current-label" x="545" y="328">Ongoing &amp; Future Research</text>
       </g>
       <a class="node core" href="/research/#hunter" aria-label="Hunter — AsiaCCS 2022" tabindex="0"><title>Hunter — AsiaCCS 2022</title><rect x="10" y="150" width="132" height="64" rx="7"/><text class="node-title" x="76" y="175" text-anchor="middle">Hunter</text><text class="node-meta" x="76" y="202" text-anchor="middle">AsiaCCS 2022</text></a>
       <a class="node core" href="/research/#mosaic" aria-label="MOSAIC — AsiaCCS 2024" tabindex="0"><title>MOSAIC — AsiaCCS 2024</title><rect x="172" y="150" width="132" height="64" rx="7"/><text class="node-title" x="238" y="175" text-anchor="middle">MOSAIC</text><text class="node-meta" x="238" y="202" text-anchor="middle">AsiaCCS 2024</text></a>
@@ -92,6 +92,7 @@ title: Yifei Cai
       </g>
     </svg>
   </div>
+  <p class="roadmap-caption roadmap-agenda-links">Explore my <a href="/research/#selective-privacy">current foundation-model privacy research</a> and <a href="/research/#future-agenda">three independent research thrusts →</a></p>
   <div class="roadmap-legend" aria-label="Roadmap legend">
     <span><i class="legend-core" aria-hidden="true"></i>Core Research Program</span>
     <span><i class="legend-related" aria-hidden="true"></i>Collaborative Research</span>

@@ -29,21 +29,21 @@ permalink: /research/
 
   <section class="section research-section" id="core-research">
     <h2>Research Foundations</h2>
-    <p>My core first-author research began with a mismatch between machine learning optimization and cryptographic computation. It has evolved from adapting existing networks to designing secure-native architectures, and from static model compression to adaptive and jointly optimized Transformer computation.</p>
+    <p>My core first-author research began with a mismatch between machine learning optimization and cryptographic computation. It has evolved from adapting existing networks to designing secure-native architectures, and from static model compression to adaptive and jointly optimized Transformer computation. From MOSAIC through DegreeSpar, I originated the core research questions and led technical design, implementation, and evaluation.</p>
 
     <h3 class="research-branch-heading">From cryptography-aware optimization to secure-native design</h3>
     <p class="research-branch-question">How can model design account for the actual cost of encrypted computation?</p>
     <div class="research-lane core-lane">
       <article class="research-milestone" id="hunter">
-        <h4>Hunter <span class="milestone-year">· 2022</span></h4>
+        <h4>Hunter <span class="milestone-year">· AsiaCCS 2022</span></h4>
         <p><strong>Aligning optimization with cryptography.</strong> My doctoral research began by identifying why reducing model size does not necessarily reduce encrypted computation. Hunter established a way to optimize structures that matter to homomorphic encryption (HE), rather than relying on conventional sparsity metrics.</p>
       </article>
       <article class="research-milestone" id="mosaic">
-        <h4>MOSAIC <span class="milestone-year">· 2024</span></h4>
+        <h4>MOSAIC <span class="milestone-year">· AsiaCCS 2024</span></h4>
         <p><strong>Expanding the optimization space.</strong> The structural constraints identified in Hunter motivated a more flexible approach. MOSAIC decouples pruning from HE-friendly structure formation, revealing that the remaining limitation lies partly in the architecture of the original model.</p>
       </article>
       <article class="research-milestone" id="strianet">
-        <h4>StriaNet <span class="milestone-year">· 2026</span></h4>
+        <h4>StriaNet <span class="milestone-year">· SaTML 2026</span></h4>
         <p><strong>Designing for security from the outset.</strong> Rather than continuing to retrofit conventional networks, StriaNet places cryptographic cost at the center of architecture design. This shifts the research question from how to compress an existing model to how to design a model that is inherently suitable for secure execution.</p>
       </article>
     </div>
@@ -53,15 +53,15 @@ permalink: /research/
     <p class="research-branch-question">How can the same principle address the more diverse sources of cost in Transformers?</p>
     <div class="research-lane core-lane">
       <article class="research-milestone" id="secdtd">
-        <h4>SecDTD <span class="milestone-year">· 2026</span></h4>
+        <h4>SecDTD <span class="milestone-year">· EuroS&amp;P 2026</span></h4>
         <p><strong>From static to input-dependent redundancy.</strong> Transformer inference exposes opportunities beyond model parameters. SecDTD extends my research to private, adaptive token selection, bringing the cost of the selection mechanism itself into the optimization problem.</p>
       </article>
       <article class="research-milestone" id="degreespar">
-        <h4>DegreeSpar <span class="milestone-year">· 2026 preprint</span></h4>
+        <h4>DegreeSpar <span class="milestone-year">· Preprint · 2026</span></h4>
         <p><strong>From individual methods to joint optimization.</strong> Token reduction, model-dimension pruning, and nonlinear approximation affect one another. DegreeSpar brings them into a unified optimization space instead of stacking independently designed methods, advancing my research toward coordinated model–protocol–system design.</p>
       </article>
     </div>
-    <p>From MOSAIC through DegreeSpar, I originated the core research questions and led technical design, implementation, and evaluation. Together, these projects establish the methodological foundation for <a href="#thrust-i">Thrust I: cryptography-aware co-design</a>.</p>
+    <p>Together, SecDTD and DegreeSpar mark a progression from adaptive token computation to unified Transformer optimization, laying the foundation for <a href="#thrust-i">Thrust I: cryptography-aware co-design</a>.</p>
   </section>
 
   <section class="section research-section" id="collaborative-research">
@@ -71,15 +71,15 @@ permalink: /research/
     <h3 class="research-branch-heading">Input-side optimization, secure systems, and hardware</h3>
     <div class="research-lane related-lane">
       <article class="research-milestone" id="tile">
-        <h4>TILE <span class="milestone-year">· 2024</span></h4>
+        <h4>TILE <span class="milestone-year">· ACSAC 2024</span></h4>
         <p>Complementing weight-side optimization, TILE explores how the organization of inputs affects encrypted computation. I contributed to this input-side secure-inference research.</p>
       </article>
       <article class="research-milestone" id="silentflow">
-        <h4>Silentflow <span class="milestone-year">· 2026</span></h4>
+        <h4>Silentflow <span class="milestone-year">· ASP-DAC 2026</span></h4>
         <p>Silentflow extends the efficiency question to resource-limited secure multiparty computation (MPC) through trusted execution and hardware–algorithm co-design.</p>
       </article>
       <article class="research-milestone" id="tami-mpc">
-        <h4>TAMI-MPC <span class="milestone-year">· 2026</span></h4>
+        <h4>TAMI-MPC <span class="milestone-year">· DAC 2026</span></h4>
         <p>TAMI-MPC investigates trusted acceleration for minimal-interaction MPC, addressing nonlinear secure inference from a hardware–protocol perspective.</p>
       </article>
     </div>
@@ -88,11 +88,11 @@ permalink: /research/
     <h3 class="research-branch-heading">AI security and LLM interpretability</h3>
     <div class="research-lane related-lane">
       <article class="research-milestone" id="df-logit">
-        <h4>DF-LoGiT <span class="milestone-year">· 2026 · Co-mentored student research</span></h4>
+        <h4>DF-LoGiT <span class="milestone-year">· ICML 2026 · Co-mentored student research</span></h4>
         <p>Data-free backdoor attacks in vision Transformers provide a complementary perspective on model security and adversarial evaluation. I contributed Transformer expertise, research design, and technical guidance.</p>
       </article>
       <article class="research-milestone" id="mixed-topology-sae">
-        <h4>AG-SAE <span class="milestone-year">· 2026 preprint · Co-mentored student research</span></h4>
+        <h4>AG-SAE <span class="milestone-year">· Preprint · 2026 · Co-mentored student research</span></h4>
         <p>Adaptive graph sparse autoencoders explore how mixed-topology feature structures can be learned from model representations. I contributed through research collaboration and Ph.D. student co-mentoring.</p>
       </article>
     </div>

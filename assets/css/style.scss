@@ -818,3 +818,91 @@ body {
   .research-page .research-milestone::before { left: calc(-.9rem - 5px); }
   .research-page .research-milestone:target, .research-page .research-thrust:target, .research-page .research-section:target { outline-offset: 3px; }
 }
+
+/* Homepage vertical rhythm: compact without compressing body text. */
+.main-content:has(.hero) {
+  padding-top: 1rem;
+}
+.main-content:has(.hero) .hero {
+  padding: .55rem 0 .2rem;
+}
+.main-content:has(.hero) .hero h1 {
+  margin: .15rem 0 .4rem;
+}
+.main-content:has(.hero) .home-toolbar {
+  margin-bottom: .15rem;
+}
+.main-content:has(.hero) .hero-links a {
+  padding-top: .36rem;
+  padding-bottom: .36rem;
+}
+.main-content:has(.hero) .home-nav {
+  padding-top: .4rem;
+  padding-bottom: .4rem;
+}
+.main-content:has(.hero) .section {
+  padding-top: .7rem;
+  padding-bottom: .75rem;
+}
+.main-content:has(.hero) .section h2 {
+  margin-bottom: .3rem;
+}
+.main-content:has(.hero) .section-heading {
+  margin-bottom: .15rem;
+}
+.main-content:has(.hero) .about-section > p:first-of-type {
+  margin-top: .35rem;
+}
+.main-content:has(.hero) .roadmap-caption {
+  margin-top: .25rem;
+  margin-bottom: .35rem;
+}
+.main-content:has(.hero) .roadmap-scroll {
+  padding-top: .1rem;
+  padding-bottom: .2rem;
+}
+.main-content:has(.hero) .roadmap-agenda-links {
+  margin-bottom: .15rem;
+}
+.main-content:has(.hero) .selected-publications .selected-pub {
+  padding-top: .65rem;
+  padding-bottom: .65rem;
+}
+.main-content:has(.hero) .selected-publications .selected-pub:first-child {
+  padding-top: .2rem;
+}
+.main-content:has(.hero) .selected-publications .pub-kicker {
+  margin-bottom: .4rem;
+}
+@media (min-width: 721px) {
+  .main-content:has(.hero) .hero {
+    row-gap: .15rem;
+  }
+  .main-content:has(.hero) .hero-photo {
+    width: 152px;
+  }
+}
+@media (max-width: 900px) {
+  .main-content:has(.hero) .home-toolbar {
+    padding: .4rem 0;
+    gap: .45rem;
+  }
+  .main-content:has(.hero) .home-nav {
+    padding: 0;
+  }
+}
+@media (max-width: 720px) {
+  .main-content:has(.hero) {
+    padding-top: .65rem;
+  }
+  .main-content:has(.hero) .hero {
+    padding: .5rem 0 .2rem;
+  }
+  .main-content:has(.hero) .hero > .eyebrow {
+    margin-bottom: .3rem;
+  }
+  .main-content:has(.hero) .section {
+    padding-top: .65rem;
+    padding-bottom: .7rem;
+  }
+}

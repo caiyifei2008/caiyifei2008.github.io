@@ -14,14 +14,38 @@ permalink: /teaching/
 
 # Teaching & Mentoring
 
-I aim to connect foundations in cybersecurity, artificial intelligence, and computer systems with hands-on practice and rigorous research. My experience includes supporting undergraduate and graduate cybersecurity instruction and mentoring Ph.D. students conducting research in AI security and privacy.
+My teaching goal is to help students move beyond successful implementation toward independent technical judgment. I connect foundational concepts in AI, cybersecurity, and computing systems with hands-on practice, encouraging students to understand why a method works, which assumptions matter, and what the evidence actually establishes.
+
+## Teaching Interests
+
+### Foundational Courses
+
+I am interested in teaching core undergraduate and introductory graduate courses that build a broad foundation in AI, security, and computing.
+
+- Artificial Intelligence
+- Machine Learning and Deep Learning
+- Cybersecurity
+- Computer and Network Security
+- Introduction to Cryptography
+- Computer Systems
+
+### Advanced and Research-Oriented Courses
+
+Drawing on my research in trustworthy AI and secure computing, I am interested in developing specialized electives and graduate-level courses.
+
+- AI Security and Trustworthy AI
+- Privacy-Preserving Machine Learning
+- Applied Cryptography and Secure Computation
+- Secure and Efficient AI Systems
+
+**Proposed elective: Secure and Efficient AI Systems.** Students would explore the interaction between model design, cryptographic protocols, and system performance. A laboratory could compare plaintext computational cost with encrypted inference latency. In a final project, teams would define a threat model, evaluate a secure AI design, and justify its trade-offs in accuracy, privacy, latency, and communication.
 
 ## Teaching Experience
 
 **Tutor, School of Cybersecurity, Old Dominion University**  
 *Jan. 2023 – Aug. 2025*
 
-I provided supplemental instruction, helped students strengthen their understanding of cybersecurity concepts, and guided hands-on labs and attack-and-defense exercises.
+Working alongside course instructors, I supported undergraduate and graduate students through hands-on security laboratories, attack-and-defense exercises, technical assignments, and individual guidance. I also graded CYSE 301 assignments under the instructor's direction.
 
 Courses supported:
 
@@ -30,25 +54,20 @@ Courses supported:
 - **CYSE 602** — Advanced Techniques for Cyber Defense (graduate)
 - **CYSE 695 TPCS** — Advanced Cyber Defense Tools (graduate)
 
+## Teaching Approach
+
+I use contrasting examples to connect theory with practice. In a CYSE 601 pfSense firewall laboratory, I guided a student in examining how the order of firewall rules can determine whether an apparently secure configuration actually protects a network while permitting legitimate traffic.
+
+In my future courses, I plan to combine conceptual explanations, guided demonstrations, and modified cases that students analyze independently. Transparent rubrics, reproducible laboratory environments, and feedback at intermediate milestones will support students with varied technical backgrounds. I will assess reasoning and evidence alongside working implementations.
+
 ## Graduate Research Mentoring
 
 **Postdoctoral Research Associate, Department of Computer Science, Iowa State University**  
 *Oct. 2025 – Present*
 
-I mentor Ph.D. students working in AI security and privacy, providing research guidance on **problem formulation, methodology development, and experimental evaluation**. I emphasize clear research questions, careful comparison with prior work, reproducible experiments, and the transition from executing assigned tasks to developing independent research judgment.
+I co-mentor Ph.D. students alongside their faculty advisors, helping them formulate research questions, develop methods, design experiments, and communicate contributions. My goal is to gradually develop their ability to make independent research decisions.
 
-## Courses I Am Interested in Teaching
-
-- Artificial Intelligence
-- Machine Learning and Deep Learning
-- Cybersecurity
-- Privacy-Preserving Machine Learning and Secure Computation
-- Secure & Efficient AI Systems
-- Computer Systems
-
-## Mentoring Approach
-
-I see effective mentoring as a progression toward research independence. Students should learn to justify the importance of a problem, design sound experiments, understand the limits of their results, and communicate their contributions clearly. I value a combination of structured guidance, critical feedback, and growing ownership of research decisions.
+In the student-led **DF-LoGiT project (ICML 2026)**, I helped refine the definition of data-free backdoor attacks, identify the relevant research gap through targeted literature review, and organize the manuscript around its central claim and supporting evidence. This experience reflects my emphasis on research judgment rather than simply producing results.
 
 ## Professional Service
 

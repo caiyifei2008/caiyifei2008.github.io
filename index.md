@@ -111,8 +111,8 @@ title: Yifei Cai
       <div class="pub-text">
         <h3>DegreeSpar: Structured Degree Sparsity for Efficient Secure Transformer Inference</h3>
         <p class="pub-authors"><strong>Yifei Cai</strong>, Zhuoran Li, Xiaozuo Shen, Hongyi Wu, and Chunsheng Xin.</p>
-        <div class="pub-kicker"><a class="pub-paper-link" href="https://arxiv.org/abs/2609.32204" target="_blank" rel="noopener">arXiv</a> · Under review · 2026</div>
-        <p class="pub-description">DegreeSpar introduces polynomial degree as a unified optimization space for secure Transformer compression, jointly optimizing nonlinear approximation, token pruning, and model pruning through structured degree sparsity. This unified approach achieves a superior accuracy–latency trade-off, delivering 2.29×–6.63× speedups across vision and language Transformers. <a class="pub-details-link" href="/research/#degreespar">Research details →</a></p>
+        <div class="pub-kicker">Under review · 2026</div>
+        <p class="pub-description">DegreeSpar introduces polynomial degree as a unified optimization space for secure Transformer compression, jointly optimizing nonlinear approximation, token pruning, and model pruning through structured degree sparsity. This unified approach achieves a superior accuracy–latency trade-off, delivering 2.29×–6.63× speedups across vision and language Transformers. <a class="pub-details-link" href="https://arxiv.org/abs/2609.32204" target="_blank" rel="noopener">Read paper →</a></p>
       </div>
       <div class="pub-figure"><img src="/assets/images/degreespar-original.png" alt="DegreeSpar overview: entry-wise, token-aligned, and dimension-aligned sparsity in a shared polynomial degree optimization space" width="870" height="549" loading="lazy"/></div>
     </article>
@@ -121,8 +121,8 @@ title: Yifei Cai
       <div class="pub-text">
         <h3>SecDTD: Dynamic Token Drop for Secure Transformers Inference</h3>
         <p class="pub-authors"><strong>Yifei Cai</strong>, Zhuoran Li, Yizhou Feng, Qiao Zhang, Hongyi Wu, Danella Zhao, and Chunsheng Xin.</p>
-        <div class="pub-kicker"><a class="pub-paper-link" href="https://doi.org/10.1109/EuroSP68448.2026.00050" target="_blank" rel="noopener">DOI</a> · IEEE EuroS&amp;P 2026</div>
-        <p class="pub-description">SecDTD introduces dynamic token dropping tailored for secure Transformer inference. Its Softmax-independent scoring enables pre-Softmax token dropping, allowing even the expensive Softmax operation itself to benefit from token reduction. SecDTD achieves up to 4.47× end-to-end inference acceleration without accuracy degradation. <a class="pub-details-link" href="/research/#secdtd">Research details →</a></p>
+        <div class="pub-kicker">IEEE EuroS&amp;P 2026</div>
+        <p class="pub-description">SecDTD introduces dynamic token dropping tailored for secure Transformer inference. Its Softmax-independent scoring enables pre-Softmax token dropping, allowing even the expensive Softmax operation itself to benefit from token reduction. SecDTD achieves up to 4.47× end-to-end inference acceleration without accuracy degradation. <a class="pub-details-link" href="https://doi.org/10.1109/EuroSP68448.2026.00050" target="_blank" rel="noopener">Read paper →</a></p>
       </div>
       <div class="pub-figure secdtd-figure"><img src="/assets/images/secdtd-comparison.png" alt="Comparison of conventional post-Softmax token dropping (left) and SecDTD pre-Softmax token dropping (right), showing earlier token reduction and its benefits across more inference operations" width="560" height="366" loading="lazy"/><div class="secdtd-labels"><span>Post-Softmax Drop</span><span>Pre-Softmax Drop</span></div></div>
     </article>
@@ -131,8 +131,8 @@ title: Yifei Cai
       <div class="pub-text">
         <h3>Towards Zero Rotation and Beyond: Architecting Neural Networks for Fast Secure Inference with Homomorphic Encryption</h3>
         <p class="pub-authors"><strong>Yifei Cai</strong>, Yizhou Feng, Qiao Zhang, Chunsheng Xin, and Hongyi Wu.</p>
-        <div class="pub-kicker"><a class="pub-paper-link" href="https://doi.org/10.1109/SaTML68715.2026.00056" target="_blank" rel="noopener">DOI</a> · IEEE SaTML 2026</div>
-        <p class="pub-description">StriaNet goes beyond the inherent limitations of HE-aware pruning by designing neural networks from scratch with inherently HE-friendly structures. Its novel exRot-free diagonal pattern eliminates external ciphertext rotations in core convolutional blocks, substantially reducing secure inference costs. <a class="pub-details-link" href="/research/#strianet">Research details →</a></p>
+        <div class="pub-kicker">IEEE SaTML 2026</div>
+        <p class="pub-description">StriaNet goes beyond the inherent limitations of HE-aware pruning by designing neural networks from scratch with inherently HE-friendly structures. Its novel exRot-free diagonal pattern eliminates external ciphertext rotations in core convolutional blocks, substantially reducing secure inference costs. <a class="pub-details-link" href="https://doi.org/10.1109/SaTML68715.2026.00056" target="_blank" rel="noopener">Read paper →</a></p>
       </div>
       <div class="pub-figure striablock-figure"><img src="/assets/images/striablock-compact.png" alt="Original StriaBlock schematic showing equivalent inference and training forms, with an exRot-free diagonal convolution pattern" width="311" height="287" loading="lazy"/><div class="striablock-label">StriaBlock · exRot-free pattern</div></div>
     </article>
@@ -141,8 +141,8 @@ title: Yifei Cai
       <div class="pub-text">
         <h3>MOSAIC: A Prune-and-Assemble Approach for Efficient Model Pruning in Privacy-Preserving Deep Learning</h3>
         <p class="pub-authors"><strong>Yifei Cai</strong>, Qiao Zhang, Rui Ning, Chunsheng Xin, and Hongyi Wu.</p>
-        <div class="pub-kicker"><a class="pub-paper-link" href="https://doi.org/10.1145/3634737.3637680" target="_blank" rel="noopener">DOI</a> · ACM AsiaCCS 2024</div>
-        <p class="pub-description">MOSAIC decouples fine-grained pruning from HE-friendly structure formation. Through function-preserving input and output channel transformations, it assembles pruned kernels into HE-friendly structures, enabling efficient secure inference while better preserving model accuracy. <a class="pub-details-link" href="/research/#mosaic">Research details →</a></p>
+        <div class="pub-kicker">ACM AsiaCCS 2024</div>
+        <p class="pub-description">MOSAIC decouples fine-grained pruning from HE-friendly structure formation. Through function-preserving input and output channel transformations, it assembles pruned kernels into HE-friendly structures, enabling efficient secure inference while better preserving model accuracy. <a class="pub-details-link" href="https://doi.org/10.1145/3634737.3637680" target="_blank" rel="noopener">Read paper →</a></p>
       </div>
       <div class="pub-figure"><img src="/assets/images/mosaic-prune-assemble.svg?v=2" alt="MOSAIC conceptual illustration: fine-grained kernel pruning followed by input and output channel reordering into an HE-friendly diagonal" width="960" height="576" loading="lazy"/></div>
     </article>
@@ -151,8 +151,8 @@ title: Yifei Cai
       <div class="pub-text">
         <h3>Hunter: HE-Friendly Structured Pruning for Efficient Privacy-Preserving Deep Learning</h3>
         <p class="pub-authors"><strong>Yifei Cai</strong>, Qiao Zhang, Rui Ning, Chunsheng Xin, and Hongyi Wu.</p>
-        <div class="pub-kicker"><a class="pub-paper-link" href="https://doi.org/10.1145/3488932.3517401" target="_blank" rel="noopener">DOI</a> · ACM AsiaCCS 2022</div>
-        <p class="pub-description">The first framework to define three HE-friendly structures for model pruning, bridging the mismatch between conventional model compression and encrypted computation. Hunter pioneered HE-aware pruning for efficient secure inference. <a class="pub-details-link" href="/research/#hunter">Research details →</a></p>
+        <div class="pub-kicker">ACM AsiaCCS 2022</div>
+        <p class="pub-description">The first framework to define three HE-friendly structures for model pruning, bridging the mismatch between conventional model compression and encrypted computation. Hunter pioneered HE-aware pruning for efficient secure inference. <a class="pub-details-link" href="https://doi.org/10.1145/3488932.3517401" target="_blank" rel="noopener">Read paper →</a></p>
       </div>
       <div class="pub-figure"><img src="/assets/images/hunter-pruning.svg?v=3" alt="Conceptual comparison of HE-friendly diagonal pruning, unstructured pruning, and conventional structured pruning" width="960" height="660" loading="lazy"/></div>
     </article>

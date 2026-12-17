@@ -9,7 +9,7 @@ permalink: /research/
   <a href="/research/" aria-current="page">Research</a>
   <a href="/publications/">Publications</a>
   <a href="/teaching/">Teaching</a>
-  <a href="/Yifei_Cai_CV.pdf" target="_blank" rel="noopener">CV</a>
+  <a href="/Yifei_Cai_CV.pdf?v=20261217" target="_blank" rel="noopener">CV</a>
 </nav>
 
 <div class="research-page research-narrative" id="research-overview">

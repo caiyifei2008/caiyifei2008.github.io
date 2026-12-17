@@ -16,7 +16,7 @@ title: Yifei Cai
 
 <div class="home-toolbar">
   <div class="hero-links">
-    <a href="/Yifei_Cai_CV.pdf" target="_blank" rel="noopener" title="View curriculum vitae (PDF)">CV</a>
+    <a href="/Yifei_Cai_CV.pdf?v=20261217" target="_blank" rel="noopener" title="View curriculum vitae (PDF)">CV</a>
     <a href="mailto:yifeic@iastate.edu">Email</a>
     <a href="https://scholar.google.com/citations?user=zouk6jUAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
     <a href="https://www.linkedin.com/in/yifei-cai/" target="_blank" rel="noopener">LinkedIn</a>

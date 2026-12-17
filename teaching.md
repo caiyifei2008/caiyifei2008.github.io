@@ -69,6 +69,8 @@ I co-mentor Ph.D. students alongside their faculty advisors, helping them formul
 
 In the student-led **DF-LoGiT project (ICML 2026)**, I helped refine the definition of data-free backdoor attacks, identify the relevant research gap through targeted literature review, and organize the manuscript around its central claim and supporting evidence. This experience reflects my emphasis on research judgment rather than simply producing results.
 
+In the student-led <strong>AG-SAE project (ICLR 2027, accepted)</strong>, I also contributed through research collaboration and Ph.D. student co-mentoring on learning mixed-topology feature graphs with adaptive graph sparse autoencoders. These projects span AI security and LLM interpretability.
+
 ## Professional Service
 
 **Journal manuscript reviewing (2023–present).** I have reviewed manuscripts for *IEEE Transactions on Computers*, *IEEE Transactions on Cloud Computing*, *IEEE Transactions on Services Computing*, and *IEEE Transactions on Mobile Computing*.

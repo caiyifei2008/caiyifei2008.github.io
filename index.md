@@ -35,9 +35,8 @@ title: Yifei Cai
   <p>My research advances trustworthy AI from model design to secure computing infrastructure, with a core focus on making privacy-preserving AI practical. I co-design machine learning models, cryptographic mechanisms, and computing systems, and collaborate on AI security, LLM interpretability, and secure hardware. I also co-mentor Ph.D. students in AI security and interpretability, with collaborative research accepted at ICML 2026 and ICLR 2027.</p>
 </section>
 
-<section class="section news-section" id="news">
-  <h2>News</h2>
-  <p><strong>Dec. 2026</strong> — Two of our papers have been accepted to <strong>ICLR 2027</strong>: <a href="https://arxiv.org/abs/2609.32204">DegreeSpar</a> (efficient secure Transformer inference) and <a href="https://arxiv.org/abs/2609.36294">AG-SAE</a> (LLM interpretability through adaptive graph sparse autoencoders). Congratulations to all co-authors!</p>
+<section class="section news-section" id="news" aria-label="News" style="background:#f0f6fc;border-left:4px solid #4879a5;border-radius:5px;padding:12px 16px;margin:24px 0;">
+  <p style="margin:0;line-height:1.6;"><strong style="color:#234b70;">📢 News</strong> <span style="color:#596a7a;">· Dec. 2026</span> — <a href="https://arxiv.org/abs/2609.32204">DegreeSpar</a> and <a href="https://arxiv.org/abs/2609.36294">AG-SAE</a> accepted to <strong>ICLR 2027</strong>!</p>
 </section>
 
 <section class="section research-roadmap" id="research-roadmap">

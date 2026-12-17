@@ -36,7 +36,7 @@ title: Yifei Cai
 </section>
 
 <section class="section news-section" id="news" aria-label="News" style="background:#f0f6fc;border-left:4px solid #4879a5;border-radius:5px;padding:12px 16px;margin:24px 0;">
-  <p style="margin:0;line-height:1.6;"><strong style="color:#234b70;">📢 News</strong> <span style="color:#596a7a;">· Dec. 2026</span> — <a href="https://arxiv.org/abs/2609.32204">DegreeSpar</a> and <a href="https://arxiv.org/abs/2609.36294">AG-SAE</a> accepted to <strong>ICLR 2027</strong>!</p>
+  <p style="margin:0;line-height:1.6;"><strong style="color:#234b70;">📢 News</strong> <span style="color:#596a7a;">· Dec. 2026</span> — Two papers accepted to <strong>ICLR 2027</strong>: <strong><a href="https://arxiv.org/abs/2609.32204">DegreeSpar</a></strong> (secure AI inference) and <strong><a href="https://arxiv.org/abs/2609.36294">AG-SAE</a></strong> (LLM interpretability).</p>
 </section>
 
 <section class="section research-roadmap" id="research-roadmap">

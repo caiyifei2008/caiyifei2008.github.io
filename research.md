@@ -47,7 +47,7 @@ permalink: /research/
         <p><strong>From static to input-dependent redundancy.</strong> Transformer inference exposes opportunities beyond model parameters. SecDTD extends my research to private, adaptive token selection, bringing the cost of the selection mechanism itself into the optimization problem.</p>
       </article>
       <article class="research-milestone" id="degreespar">
-        <h4>DegreeSpar <span class="milestone-year">· Preprint · 2026</span></h4>
+        <h4>DegreeSpar <span class="milestone-year">· ICLR 2027 · Accepted</span></h4>
         <p><strong>From individual methods to joint optimization.</strong> Token reduction, model-dimension pruning, and nonlinear approximation affect one another. DegreeSpar brings them into a unified optimization space instead of stacking independently designed methods, advancing my research toward coordinated model–protocol–system design.</p>
       </article>
     </div>
@@ -82,7 +82,7 @@ permalink: /research/
         <p>Data-free backdoor attacks in vision Transformers provide a complementary perspective on model security and adversarial evaluation. I contributed Transformer expertise, research design, and technical guidance.</p>
       </article>
       <article class="research-milestone" id="mixed-topology-sae">
-        <h4>AG-SAE <span class="milestone-year">· Preprint · 2026 · Co-mentored student research</span></h4>
+        <h4>AG-SAE <span class="milestone-year">· ICLR 2027 · Accepted · Co-mentored student research</span></h4>
         <p>Adaptive graph sparse autoencoders explore how mixed-topology feature structures can be learned from model representations. I contributed through research collaboration and Ph.D. student co-mentoring.</p>
       </article>
     </div>
